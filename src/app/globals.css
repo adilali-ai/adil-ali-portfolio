@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #0F2040;
+  --navy-deep: #09152B;
+  --gold: #C9A227;
+  --gold-soft: #DFC36B;
+  --white: #FFFFFF;
+  --light-gray: #F2F3F5;
+  --off-white: #F8F7F3;
+  --ink: #0F2040;
+  --muted: #526077;
+  --border-subtle: rgba(15, 32, 64, 0.09);
+}
+
+@theme inline {
+  --color-navy: var(--navy);
+  --color-navy-deep: var(--navy-deep);
+  --color-gold: var(--gold);
+  --color-off-white: var(--off-white);
+  --color-light-gray: var(--light-gray);
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--off-white);
+  color: var(--ink);
+  font-family: var(--font-plus-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle, calm Apple/Stripe-inspired motion */
+@keyframes heroFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes goldLineGrow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.animate-hero-fade {
+  animation: heroFadeIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-hero-fade-delay {
+  opacity: 0;
+  animation: heroFadeIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.16s forwards;
+}
+
+.animate-hero-fade-delay-2 {
+  opacity: 0;
+  animation: heroFadeIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.28s forwards;
+}
+
+.animate-gold-line {
+  transform-origin: left center;
+  transform: scaleX(0);
+  animation: goldLineGrow 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.3s forwards;
+}
+
+/* Scroll reveal: gentle fade-up (0.6s, slow) */
+.reveal-hidden {
+  opacity: 0;
+  transform: translateY(18px);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-hero-fade,
+  .animate-hero-fade-delay,
+  .animate-hero-fade-delay-2,
+  .animate-gold-line {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .reveal-hidden,
+  .reveal-visible {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
