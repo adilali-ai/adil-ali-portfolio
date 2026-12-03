@@ -56,7 +56,7 @@ export default function Contact() {
                   href="https://wa.me/923475141026"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-11 w-full flex-wrap items-center justify-center gap-2 rounded-xl bg-gold px-6 py-4 text-center text-sm font-semibold leading-snug text-navy-deep transition-colors duration-300 hover:bg-gold-soft sm:w-auto sm:flex-nowrap"
+                  className="btn-anim inline-flex min-h-11 w-full flex-wrap items-center justify-center gap-2 rounded-xl bg-gold px-6 py-4 text-center text-sm font-semibold leading-snug text-navy-deep transition-colors duration-300 hover:bg-gold-soft sm:w-auto sm:flex-nowrap"
                 >
                   <svg
                     className="h-5 w-5 shrink-0 text-navy-deep"
@@ -213,7 +213,7 @@ export default function Contact() {
                 <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                   <button
                     type="submit"
-                    className="inline-flex min-h-11 w-full items-center justify-center rounded-lg bg-gold px-6 py-3.5 text-sm font-semibold text-navy-deep transition-colors duration-300 hover:bg-gold-soft cursor-pointer sm:w-auto"
+                    className="btn-anim inline-flex min-h-11 w-full items-center justify-center rounded-lg bg-gold px-6 py-3.5 text-sm font-semibold text-navy-deep transition-colors duration-300 hover:bg-gold-soft cursor-pointer sm:w-auto"
                   >
                     Send Inquiry
                   </button>

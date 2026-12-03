@@ -49,7 +49,7 @@ export default function Process() {
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((item, index) => (
             <Reveal key={item.step} delay={index * 70}>
-              <div className="h-full rounded-2xl border border-line bg-surface-2 p-6">
+              <div className="h-full rounded-2xl border border-line bg-surface-2 p-6 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-gold hover:shadow-[0_12px_28px_rgba(201,162,39,0.15),0_12px_28px_rgba(0,0,0,0.35)]">
                 <span className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-gold text-xs font-semibold tracking-wider text-navy-deep">
                   {item.step}
                 </span>

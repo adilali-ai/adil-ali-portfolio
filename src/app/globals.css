@@ -121,6 +121,112 @@ body {
     transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+/* Shared button motion: smooth scale + soft gold glow on hover.
+   Applied site-wide (Navbar, Hero, SelectedWork links, Contact CTAs).
+   Transform/opacity only — no layout animation. */
+.btn-anim {
+  transition: transform 0.25s ease, box-shadow 0.25s ease,
+    background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+  will-change: transform;
+}
+
+.btn-anim:hover {
+  transform: translateY(-1px) scale(1.04);
+  box-shadow: 0 8px 24px rgba(201, 162, 39, 0.35),
+    0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.btn-anim:active {
+  transform: scale(0.98);
+}
+
+.btn-anim:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* Hero typewriter caret */
+@keyframes caretBlink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.typewriter-caret {
+  display: inline-block;
+  margin-left: 2px;
+  color: var(--gold);
+  animation: caretBlink 1s step-end infinite;
+}
+
+/* Lightweight background motion: CSS-only floating gradient orbs.
+   Three blurred radial gradients, very low opacity, pointer-events none.
+   No JS canvas, no images, transform/opacity only. */
+@keyframes orbFloat {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(24px, -28px, 0) scale(1.08);
+  }
+}
+
+.orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(70px);
+  pointer-events: none;
+  animation: orbFloat 18s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.orb-gold {
+  background: radial-gradient(circle, rgba(201, 162, 39, 0.22), transparent 65%);
+}
+
+.orb-navy {
+  background: radial-gradient(circle, rgba(22, 46, 89, 0.55), transparent 65%);
+  animation-duration: 24s;
+  animation-delay: -6s;
+}
+
+.orb-soft {
+  background: radial-gradient(circle, rgba(223, 195, 107, 0.14), transparent 65%);
+  animation-duration: 28s;
+  animation-delay: -12s;
+}
+
+/* 3D tilt cards (SelectedWork): perspective on the wrapper, the card
+   itself is rotated by JS. Transition only on leave/reset. */
+.tilt-wrap {
+  perspective: 900px;
+  height: 100%;
+}
+
+.tilt-card {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.tilt-card.tilt-reset {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* Skills progress bars: width animates 0 -> target on scroll into view. */
+.skill-bar-fill {
+  transition: width 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: width;
+}
+
+/* Mobile: keep motion light — shorter reveals, no orbs. */
+@media (max-width: 767px) {
+  .reveal-visible {
+    transition-duration: 0.45s;
+  }
+  .orb {
+    display: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -138,5 +244,20 @@ body {
     opacity: 1 !important;
     transform: none !important;
     transition: none !important;
+  }
+  .orb,
+  .typewriter-caret {
+    animation: none !important;
+  }
+  .orb {
+    display: none;
+  }
+  .btn-anim:hover,
+  .btn-anim:active {
+    transform: none;
+    box-shadow: none;
+  }
+  .skill-bar-fill {
+    transition: none;
   }
 }

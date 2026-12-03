@@ -1,6 +1,9 @@
+import Reveal from "./Reveal";
+
 export default function Footer() {
   return (
-    <footer className="bg-navy-deep py-12 text-white">
+    <footer className="scroll-mt-20 bg-navy-deep py-12 text-white">
+      <Reveal>
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="flex flex-col gap-8 border-b border-white/10 pb-10 md:flex-row md:items-center md:justify-between">
           <div className="min-w-0">
@@ -22,6 +25,9 @@ export default function Footer() {
           <nav className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/75" aria-label="Footer">
             <a href="#about" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               About
+            </a>
+            <a href="#skills" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
+              Skills
             </a>
             <a href="#services" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               Services
@@ -61,6 +67,7 @@ export default function Footer() {
           </div>
         </div>
       </div>
+      </Reveal>
     </footer>
   );
 }

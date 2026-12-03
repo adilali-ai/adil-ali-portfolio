@@ -48,7 +48,7 @@ export default function About() {
                 {pillars.map((pillar) => (
                   <div
                     key={pillar.label}
-                    className="rounded-xl border border-line bg-surface-2 p-4"
+                    className="rounded-xl border border-line bg-surface-2 p-4 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-gold"
                   >
                     <h3 className="text-sm font-semibold text-ink">
                       {pillar.label}

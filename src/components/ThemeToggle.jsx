@@ -47,7 +47,7 @@ export default function ThemeToggle() {
       }
       aria-pressed={theme === "light"}
       title={theme === "dark" ? "Light theme" : "Dark theme"}
-      className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-line bg-surface text-ink transition-colors duration-200 hover:border-gold"
+      className="btn-anim inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-line bg-surface text-ink transition-colors duration-200 hover:border-gold"
     >
       {/* Sun = currently dark, tap to go light. Moon = currently light. */}
       {theme === "light" ? (

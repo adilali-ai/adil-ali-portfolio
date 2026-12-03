@@ -5,6 +5,7 @@ import ThemeToggle from "./ThemeToggle";
 
 const navLinks = [
   { label: "About", href: "#about" },
+  { label: "Skills", href: "#skills" },
   { label: "Services", href: "#services" },
   { label: "Work", href: "#work" },
   { label: "Process", href: "#process" },
@@ -29,8 +30,8 @@ export default function Navbar() {
     <header
       className={`sticky top-0 z-50 transition-all duration-300 ease-out ${
         scrolled
-          ? "bg-surface/95 backdrop-blur-md shadow-[0_6px_28px_rgba(0,0,0,0.35)] border-b border-line"
-          : "bg-bg/90 backdrop-blur-sm border-b border-transparent"
+          ? "bg-surface/85 backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.45)] border-b border-line"
+          : "bg-bg/70 backdrop-blur-md border-b border-transparent"
       }`}
     >
       <div className="mx-auto flex max-w-6xl min-w-0 items-center justify-between gap-3 px-4 py-3 sm:px-6 sm:py-4">
@@ -71,7 +72,7 @@ export default function Navbar() {
           <ThemeToggle />
           <a
             href="#contact"
-            className="hidden min-h-11 items-center rounded-lg bg-gold px-4 py-2.5 text-sm font-semibold text-navy-deep transition-colors duration-300 hover:bg-gold-soft md:inline-flex"
+            className="btn-anim hidden min-h-11 items-center rounded-lg bg-gold px-4 py-2.5 text-sm font-semibold text-navy-deep transition-colors duration-300 hover:bg-gold-soft md:inline-flex"
           >
             Start a Project
           </a>
@@ -118,7 +119,7 @@ export default function Navbar() {
             <a
               href="#contact"
               onClick={() => setMenuOpen(false)}
-              className="mt-2 inline-flex min-h-11 items-center justify-center rounded-lg bg-gold px-4 py-2.5 text-sm font-semibold text-navy-deep transition-colors duration-300 hover:bg-gold-soft"
+              className="btn-anim mt-2 inline-flex min-h-11 items-center justify-center rounded-lg bg-gold px-4 py-2.5 text-sm font-semibold text-navy-deep transition-colors duration-300 hover:bg-gold-soft"
             >
               Start a Project
             </a>

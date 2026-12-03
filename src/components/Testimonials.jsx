@@ -49,7 +49,7 @@ export default function Testimonials() {
         <div className="mt-12 grid gap-6 lg:grid-cols-3">
           {testimonials.map((item, index) => (
             <Reveal key={item.region} delay={index * 75}>
-              <figure className="flex h-full flex-col justify-between rounded-2xl border border-line bg-surface p-7">
+              <figure className="flex h-full flex-col justify-between rounded-2xl border border-line bg-surface p-7 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-gold hover:shadow-[0_14px_34px_rgba(201,162,39,0.15),0_14px_34px_rgba(0,0,0,0.4)]">
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="rounded-md bg-gold px-2.5 py-1 text-[11px] font-semibold tracking-wider text-navy-deep">

@@ -95,7 +95,7 @@ export default function Services() {
         <div className="mt-12 grid gap-6 md:grid-cols-2">
           {services.map((service, index) => (
             <Reveal key={service.number} delay={index * 70}>
-              <article className="group h-full rounded-2xl border border-line bg-surface p-7 transition-all duration-300 ease-out hover:-translate-y-[2px] hover:border-gold hover:shadow-[0_14px_34px_rgba(0,0,0,0.4)]">
+              <article className="group h-full rounded-2xl border border-line bg-surface p-7 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-gold hover:shadow-[0_14px_34px_rgba(201,162,39,0.18),0_14px_34px_rgba(0,0,0,0.4)]">
                 <div className="flex items-center justify-between">
                   <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-surface-2 text-ink transition-colors duration-300 group-hover:bg-gold group-hover:text-navy-deep">
                     {service.icon}

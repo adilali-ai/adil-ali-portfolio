@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Reveal from "./Reveal";
 
 const stats = [
   { value: 45, suffix: "+", label: "Projects Delivered" },
@@ -77,9 +78,10 @@ export default function Stats() {
     <section
       ref={sectionRef}
       aria-label="Key Metrics"
-      className="border-y border-line bg-navy-deep py-14 text-white"
+      className="scroll-mt-20 border-y border-line bg-navy-deep py-14 text-white"
     >
-      <div className="mx-auto grid max-w-6xl grid-cols-2 gap-8 px-6 lg:grid-cols-4">
+      <Reveal>
+      <div className="mx-auto grid max-w-6xl grid-cols-2 gap-8 px-4 sm:px-6 lg:grid-cols-4">
         {stats.map((stat) => (
           <div key={stat.label} className="text-center sm:text-left">
             <div className="text-3xl font-semibold tracking-tight text-white sm:text-4xl">
@@ -94,6 +96,7 @@ export default function Stats() {
           </div>
         ))}
       </div>
+      </Reveal>
     </section>
   );
 }

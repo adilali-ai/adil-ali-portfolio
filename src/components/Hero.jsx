@@ -1,10 +1,85 @@
+"use client";
+
+import { useEffect, useState } from "react";
+
+const ROLES = [
+  "Web Developer",
+  "SaaS Builder",
+  "AI Video Creator",
+  "Automation Specialist",
+];
+
+/**
+ * Hero typewriter: cycles the four roles, typing then deleting each
+ * one, with a blinking gold caret. Lightweight — one interval, no
+ * dependencies. With prefers-reduced-motion the first role is shown
+ * statically and no timer runs. The heading, paragraph and CTAs keep
+ * their existing fade-in entrance.
+ */
+function useTypewriter() {
+  const [text, setText] = useState("");
+
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      // setState in a callback, not synchronously in the effect body
+      // (react-hooks/set-state-in-effect).
+      const frameId = requestAnimationFrame(() => setText(ROLES[0]));
+      return () => cancelAnimationFrame(frameId);
+    }
+
+    let role = 0;
+    let pos = 0;
+    let deleting = false;
+    let timer;
+
+    const tick = () => {
+      const current = ROLES[role];
+      if (!deleting) {
+        pos += 1;
+        setText(current.slice(0, pos));
+        if (pos === current.length) {
+          deleting = true;
+          timer = setTimeout(tick, 1600);
+          return;
+        }
+        timer = setTimeout(tick, 70);
+      } else {
+        pos -= 1;
+        setText(current.slice(0, pos));
+        if (pos === 0) {
+          deleting = false;
+          role = (role + 1) % ROLES.length;
+          timer = setTimeout(tick, 350);
+          return;
+        }
+        timer = setTimeout(tick, 35);
+      }
+    };
+
+    timer = setTimeout(tick, 500);
+    return () => clearTimeout(timer);
+  }, []);
+
+  return { text };
+}
+
 export default function Hero() {
+  const { text } = useTypewriter();
+
   return (
     <section
       id="top"
       className="relative scroll-mt-20 overflow-hidden bg-bg pt-12 pb-16 sm:pt-24 sm:pb-28"
     >
-      <div className="mx-auto grid max-w-6xl min-w-0 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10">
+      {/* Lightweight background motion: CSS-only floating gradient orbs.
+          Hidden on mobile (<768px) and with prefers-reduced-motion. */}
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+        <span className="orb orb-gold left-[-5%] top-[-10%] h-72 w-72" />
+        <span className="orb orb-navy right-[-8%] top-[20%] h-96 w-96" />
+        <span className="orb orb-soft bottom-[-15%] left-[30%] h-80 w-80" />
+      </div>
+
+      <div className="relative mx-auto grid max-w-6xl min-w-0 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10">
         {/* Left Content */}
         <div className="min-w-0 lg:col-span-7">
           <div className="animate-hero-fade">
@@ -21,6 +96,13 @@ export default function Hero() {
             <div className="mt-5 h-[2.5px] w-28 overflow-hidden rounded-full bg-line">
               <div className="animate-gold-line h-full w-full bg-gold" />
             </div>
+
+            {/* Typing roles line */}
+            <p className="mt-5 min-h-7 text-lg font-semibold text-gold sm:text-xl" aria-live="polite">
+              {text}
+              <span className="typewriter-caret" aria-hidden="true">|</span>
+              <span className="sr-only">Web Developer, SaaS Builder, AI Video Creator, Automation Specialist</span>
+            </p>
           </div>
 
           <p className="animate-hero-fade-delay mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
@@ -33,7 +115,7 @@ export default function Hero() {
           <div className="animate-hero-fade-delay-2 mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
             <a
               href="#work"
-              className="inline-flex min-h-11 w-full items-center justify-center rounded-lg bg-gold px-6 py-3.5 text-sm font-semibold text-navy-deep transition-colors duration-300 hover:bg-gold-soft sm:w-auto"
+              className="btn-anim inline-flex min-h-11 w-full items-center justify-center rounded-lg bg-gold px-6 py-3.5 text-sm font-semibold text-navy-deep transition-colors duration-300 hover:bg-gold-soft sm:w-auto"
             >
               View Selected Work
             </a>
@@ -41,7 +123,7 @@ export default function Hero() {
               href="https://wa.me/923475141026"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg border border-line bg-surface px-6 py-3.5 text-sm font-medium text-ink transition-colors duration-300 hover:border-gold sm:w-auto"
+              className="btn-anim inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg border border-line bg-surface px-6 py-3.5 text-sm font-medium text-ink transition-colors duration-300 hover:border-gold sm:w-auto"
             >
               Chat on WhatsApp
             </a>
