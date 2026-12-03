@@ -1,37 +1,70 @@
 @import "tailwindcss";
 
+/*
+ * Theme tokens — dark is the default.
+ * The <html> element carries NO class in dark mode and `.light` in light
+ * mode. An inline script in layout.js applies the stored choice before
+ * first paint (see Next.js "Preventing Flash Before Hydration" guide), so
+ * there is no flash of the wrong theme and no hydration mismatch.
+ * Components use only these semantic tokens (bg-bg, bg-surface,
+ * text-ink, text-muted, border-line, bg-gold, …) — never a hardcoded
+ * light/dark hex — so the whole UI flips with the one class.
+ */
 :root {
-  --navy: #0F2040;
-  --navy-deep: #09152B;
-  --gold: #C9A227;
-  --gold-soft: #DFC36B;
-  --white: #FFFFFF;
-  --light-gray: #F2F3F5;
-  --off-white: #F8F7F3;
-  --ink: #0F2040;
+  --navy: #0f2040;
+  --navy-deep: #09152b;
+  --gold: #c9a227;
+  --gold-soft: #dfc36b;
+  /* Dark palette (default) */
+  --bg: #080e1c;
+  --bg-soft: #0d1526;
+  --surface: #101a2e;
+  --surface-2: #16233c;
+  --ink: #f2f4f8;
+  --muted: #9aa7bd;
+  --line: rgba(255, 255, 255, 0.1);
+  color-scheme: dark;
+}
+
+.light {
+  /* Light palette (opt-in via the theme toggle) */
+  --bg: #f8f7f3;
+  --bg-soft: #f2f3f5;
+  --surface: #ffffff;
+  --surface-2: #f8f7f3;
+  --ink: #0f2040;
   --muted: #526077;
-  --border-subtle: rgba(15, 32, 64, 0.09);
+  --line: rgba(15, 32, 64, 0.1);
+  color-scheme: light;
 }
 
 @theme inline {
   --color-navy: var(--navy);
   --color-navy-deep: var(--navy-deep);
   --color-gold: var(--gold);
-  --color-off-white: var(--off-white);
-  --color-light-gray: var(--light-gray);
+  --color-gold-soft: var(--gold-soft);
+  --color-bg: var(--bg);
+  --color-bg-soft: var(--bg-soft);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
   --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
-  background-color: var(--off-white);
+  background-color: var(--bg);
   color: var(--ink);
   font-family: var(--font-plus-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
 }
 
 /* Subtle, calm Apple/Stripe-inspired motion */

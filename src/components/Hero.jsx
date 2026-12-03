@@ -2,38 +2,38 @@ export default function Hero() {
   return (
     <section
       id="top"
-      className="relative overflow-hidden bg-[#F8F7F3] pt-16 pb-20 sm:pt-24 sm:pb-28"
+      className="relative scroll-mt-20 overflow-hidden bg-bg pt-12 pb-16 sm:pt-24 sm:pb-28"
     >
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 lg:grid-cols-12 lg:gap-10">
+      <div className="mx-auto grid max-w-6xl min-w-0 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10">
         {/* Left Content */}
-        <div className="lg:col-span-7">
+        <div className="min-w-0 lg:col-span-7">
           <div className="animate-hero-fade">
-            <span className="inline-flex items-center gap-2 rounded-full border border-[#0F2040]/12 bg-white px-3.5 py-1.5 text-xs font-medium tracking-wide text-[#0F2040]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#C9A227]" />
-              Based in Pakistan · Working with Clients Worldwide
+            <span className="inline-flex max-w-full items-center gap-2 rounded-full border border-line bg-surface px-3.5 py-1.5 text-xs font-medium tracking-wide text-ink">
+              <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-gold" />
+              <span className="min-w-0 break-words">Based in Pakistan · Working with Clients Worldwide</span>
             </span>
 
-            <h1 className="mt-6 text-4xl font-semibold leading-[1.12] tracking-tight text-[#0F2040] sm:text-5xl lg:text-[54px]">
+            <h1 className="mt-6 text-[1.9rem] font-semibold leading-[1.15] tracking-tight text-ink break-words sm:text-5xl sm:leading-[1.12] lg:text-[54px]">
               Digital Products, AI Video &amp; Automation Built for Global Scale.
             </h1>
 
             {/* Gold line grows under heading */}
-            <div className="mt-5 h-[2.5px] w-28 overflow-hidden rounded-full bg-[#0F2040]/10">
-              <div className="animate-gold-line h-full w-full bg-[#C9A227]" />
+            <div className="mt-5 h-[2.5px] w-28 overflow-hidden rounded-full bg-line">
+              <div className="animate-gold-line h-full w-full bg-gold" />
             </div>
           </div>
 
-          <p className="animate-hero-fade-delay mt-6 max-w-xl text-base leading-relaxed text-[#526077] sm:text-lg">
-            I&apos;m <strong className="font-semibold text-[#0F2040]">Adil Ali</strong> — a Web
+          <p className="animate-hero-fade-delay mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
+            I&apos;m <strong className="font-semibold text-ink">Adil Ali</strong> — a Web
             Developer &amp; SaaS Builder, AI Video Creator, and Automation Specialist partnering
             with founders and teams across the USA, UK, UAE, and Europe to ship high-trust
             software and intelligent workflows.
           </p>
 
-          <div className="animate-hero-fade-delay-2 mt-9 flex flex-wrap items-center gap-4">
+          <div className="animate-hero-fade-delay-2 mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
             <a
               href="#work"
-              className="inline-flex items-center justify-center rounded-lg bg-[#0F2040] px-6 py-3.5 text-sm font-medium text-white transition-colors duration-300 hover:bg-[#193362]"
+              className="inline-flex min-h-11 w-full items-center justify-center rounded-lg bg-gold px-6 py-3.5 text-sm font-semibold text-navy-deep transition-colors duration-300 hover:bg-gold-soft sm:w-auto"
             >
               View Selected Work
             </a>
@@ -41,7 +41,7 @@ export default function Hero() {
               href="https://wa.me/923475141026"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-lg border border-[#0F2040]/18 bg-white px-6 py-3.5 text-sm font-medium text-[#0F2040] transition-colors duration-300 hover:border-[#C9A227] hover:bg-[#F2F3F5]"
+              className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg border border-line bg-surface px-6 py-3.5 text-sm font-medium text-ink transition-colors duration-300 hover:border-gold sm:w-auto"
             >
               Chat on WhatsApp
             </a>
@@ -49,18 +49,18 @@ export default function Hero() {
         </div>
 
         {/* Right Executive Summary Card */}
-        <div className="animate-hero-fade-delay-2 lg:col-span-5">
-          <div className="rounded-2xl border border-[#0F2040]/10 bg-white p-7 shadow-[0_18px_50px_rgba(15,32,64,0.06)]">
-            <div className="flex items-center justify-between border-b border-[#0F2040]/8 pb-5">
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-widest text-[#C9A227]">
+        <div className="animate-hero-fade-delay-2 min-w-0 lg:col-span-5">
+          <div className="rounded-2xl border border-line bg-surface p-5 shadow-[0_18px_50px_rgba(0,0,0,0.4)] sm:p-7">
+            <div className="flex min-w-0 items-center justify-between gap-3 border-b border-line pb-5">
+              <div className="min-w-0">
+                <p className="text-xs font-semibold uppercase tracking-widest text-gold">
                   Core Disciplines
                 </p>
-                <p className="mt-1 text-lg font-semibold text-[#0F2040]">
+                <p className="mt-1 text-lg font-semibold text-ink">
                   End-to-End Execution
                 </p>
               </div>
-              <span className="rounded-md bg-[#F2F3F5] px-2.5 py-1 text-xs font-medium text-[#0F2040]">
+              <span className="shrink-0 rounded-md bg-surface-2 px-2.5 py-1 text-xs font-medium text-ink">
                 Available Q4
               </span>
             </div>
@@ -82,24 +82,24 @@ export default function Hero() {
               ].map((item) => (
                 <div
                   key={item.title}
-                  className="rounded-xl border border-[#0F2040]/6 bg-[#F8F7F3] p-4"
+                  className="rounded-xl border border-line bg-surface-2 p-4"
                 >
                   <div className="flex items-center gap-2.5">
-                    <span className="h-2 w-2 rounded-full bg-[#C9A227]" />
-                    <h2 className="text-sm font-semibold text-[#0F2040]">{item.title}</h2>
+                    <span className="h-2 w-2 shrink-0 rounded-full bg-gold" />
+                    <h2 className="text-sm font-semibold text-ink">{item.title}</h2>
                   </div>
-                  <p className="mt-1.5 text-xs leading-relaxed text-[#526077]">
+                  <p className="mt-1.5 text-xs leading-relaxed text-muted">
                     {item.desc}
                   </p>
                 </div>
               ))}
             </div>
 
-            <div className="mt-6 flex items-center justify-between border-t border-[#0F2040]/8 pt-4 text-xs text-[#526077]">
-              <span>Direct Response</span>
+            <div className="mt-6 flex flex-wrap items-center justify-between gap-2 border-t border-line pt-4 text-xs text-muted">
+              <span className="shrink-0">Direct Response</span>
               <a
                 href="mailto:adilpst2020@gmail.com"
-                className="font-medium text-[#0F2040] transition-colors duration-300 hover:text-[#C9A227]"
+                className="min-w-0 font-medium break-all text-ink transition-colors duration-300 hover:text-gold"
               >
                 adilpst2020@gmail.com
               </a>

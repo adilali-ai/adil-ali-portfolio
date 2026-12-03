@@ -77,7 +77,7 @@ export default function Stats() {
     <section
       ref={sectionRef}
       aria-label="Key Metrics"
-      className="border-y border-[#0F2040]/8 bg-[#0F2040] py-14 text-white"
+      className="border-y border-line bg-navy-deep py-14 text-white"
     >
       <div className="mx-auto grid max-w-6xl grid-cols-2 gap-8 px-6 lg:grid-cols-4">
         {stats.map((stat) => (
@@ -89,7 +89,7 @@ export default function Stats() {
                 started={started}
               />
             </div>
-            <div className="mt-1.5 h-[2px] w-8 bg-[#C9A227] mx-auto sm:mx-0" />
+            <div className="mt-1.5 h-[2px] w-8 bg-gold mx-auto sm:mx-0" />
             <p className="mt-2.5 text-sm font-normal text-white/75">{stat.label}</p>
           </div>
         ))}

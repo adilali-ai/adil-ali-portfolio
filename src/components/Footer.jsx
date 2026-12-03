@@ -1,49 +1,52 @@
 export default function Footer() {
   return (
-    <footer className="bg-[#0F2040] py-12 text-white">
-      <div className="mx-auto max-w-6xl px-6">
-        <div className="flex flex-col gap-8 border-b border-white/12 pb-10 md:flex-row md:items-center md:justify-between">
-          <div>
+    <footer className="bg-navy-deep py-12 text-white">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <div className="flex flex-col gap-8 border-b border-white/10 pb-10 md:flex-row md:items-center md:justify-between">
+          <div className="min-w-0">
             <div className="flex items-center gap-3">
-              <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-white/10 text-sm font-semibold tracking-wider text-[#C9A227]">
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-gold text-sm font-semibold tracking-wider text-navy-deep">
                 AA
               </span>
-              <div>
+              <div className="min-w-0">
                 <p className="text-base font-semibold tracking-tight text-white">
                   Adil Ali
                 </p>
-                <p className="text-xs text-white/65">
+                <p className="text-xs break-words text-white/65">
                   Web Developer &amp; SaaS Builder · AI Video Creator · Automation Specialist
                 </p>
               </div>
             </div>
           </div>
 
-          <nav className="flex flex-wrap gap-6 text-sm text-white/75" aria-label="Footer">
-            <a href="#about" className="transition-colors duration-300 hover:text-[#C9A227]">
+          <nav className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/75" aria-label="Footer">
+            <a href="#about" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               About
             </a>
-            <a href="#services" className="transition-colors duration-300 hover:text-[#C9A227]">
+            <a href="#services" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               Services
             </a>
-            <a href="#work" className="transition-colors duration-300 hover:text-[#C9A227]">
+            <a href="#work" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               Work
             </a>
-            <a href="#process" className="transition-colors duration-300 hover:text-[#C9A227]">
+            <a href="#process" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               Process
             </a>
-            <a href="#contact" className="transition-colors duration-300 hover:text-[#C9A227]">
+            <a href="#testimonials" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
+              Testimonials
+            </a>
+            <a href="#contact" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               Contact
             </a>
           </nav>
         </div>
 
         <div className="mt-8 flex flex-col gap-4 text-xs text-white/60 sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 Adil Ali. Based in Pakistan · Serving Clients Worldwide.</p>
-          <div className="flex flex-wrap items-center gap-5">
+          <p className="break-words">© 2026 Adil Ali. Based in Pakistan · Serving Clients Worldwide.</p>
+          <div className="flex min-w-0 flex-wrap items-center gap-x-5 gap-y-2">
             <a
               href="mailto:adilpst2020@gmail.com"
-              className="transition-colors duration-300 hover:text-white"
+              className="inline-flex min-h-11 items-center break-all transition-colors duration-300 hover:text-white"
             >
               adilpst2020@gmail.com
             </a>
@@ -51,7 +54,7 @@ export default function Footer() {
               href="https://wa.me/923475141026"
               target="_blank"
               rel="noopener noreferrer"
-              className="transition-colors duration-300 hover:text-[#C9A227]"
+              className="inline-flex min-h-11 items-center transition-colors duration-300 hover:text-gold"
             >
               WhatsApp: +923475141026
             </a>

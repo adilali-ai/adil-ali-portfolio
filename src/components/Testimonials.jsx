@@ -29,17 +29,17 @@ const testimonials = [
 
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="bg-[#F2F3F5] py-20 sm:py-24">
-      <div className="mx-auto max-w-6xl px-6">
+    <section id="testimonials" className="scroll-mt-20 bg-bg-soft py-20 sm:py-24">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <Reveal>
           <div className="max-w-2xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C9A227]">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">
               Client Testimonials
             </p>
-            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[#0F2040] sm:text-4xl">
+            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-ink break-words sm:text-4xl">
               Trusted by International Teams
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-[#526077]">
+            <p className="mt-4 text-base leading-relaxed text-muted">
               Long-term partnerships across North America, the United Kingdom, and the
               Middle East.
             </p>
@@ -49,25 +49,25 @@ export default function Testimonials() {
         <div className="mt-12 grid gap-6 lg:grid-cols-3">
           {testimonials.map((item, index) => (
             <Reveal key={item.region} delay={index * 75}>
-              <figure className="flex h-full flex-col justify-between rounded-2xl border border-[#0F2040]/10 bg-white p-7">
+              <figure className="flex h-full flex-col justify-between rounded-2xl border border-line bg-surface p-7">
                 <div>
-                  <div className="flex items-center justify-between">
-                    <span className="rounded-md bg-[#0F2040] px-2.5 py-1 text-[11px] font-semibold tracking-wider text-white">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="rounded-md bg-gold px-2.5 py-1 text-[11px] font-semibold tracking-wider text-navy-deep">
                       {item.region}
                     </span>
-                    <span className="text-xs font-medium text-[#526077]">
+                    <span className="text-xs font-medium text-muted">
                       {item.country}
                     </span>
                   </div>
 
-                  <blockquote className="mt-6 text-sm leading-relaxed text-[#0F2040]/90">
+                  <blockquote className="mt-6 text-sm leading-relaxed text-ink/90">
                     &ldquo;{item.quote}&rdquo;
                   </blockquote>
                 </div>
 
-                <figcaption className="mt-6 border-t border-[#0F2040]/8 pt-5">
-                  <div className="text-sm font-semibold text-[#0F2040]">{item.name}</div>
-                  <div className="mt-0.5 text-xs text-[#526077]">{item.role}</div>
+                <figcaption className="mt-6 border-t border-line pt-5">
+                  <div className="text-sm font-semibold text-ink">{item.name}</div>
+                  <div className="mt-0.5 text-xs text-muted">{item.role}</div>
                 </figcaption>
               </figure>
             </Reveal>

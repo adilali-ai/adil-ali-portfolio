@@ -75,17 +75,17 @@ const services = [
 
 export default function Services() {
   return (
-    <section id="services" className="bg-[#F2F3F5] py-20 sm:py-24">
-      <div className="mx-auto max-w-6xl px-6">
+    <section id="services" className="scroll-mt-20 bg-bg-soft py-20 sm:py-24">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <Reveal>
           <div className="max-w-2xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C9A227]">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">
               Services
             </p>
-            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[#0F2040] sm:text-4xl">
+            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-ink break-words sm:text-4xl">
               Focused Capabilities for Modern Businesses
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-[#526077]">
+            <p className="mt-4 text-base leading-relaxed text-muted">
               Four specialized disciplines designed to launch products faster, elevate
               brand authority, and automate repetitive operations.
             </p>
@@ -95,30 +95,30 @@ export default function Services() {
         <div className="mt-12 grid gap-6 md:grid-cols-2">
           {services.map((service, index) => (
             <Reveal key={service.number} delay={index * 70}>
-              <article className="group h-full rounded-2xl border border-[#0F2040]/10 bg-white p-7 transition-all duration-300 ease-out hover:-translate-y-[2px] hover:border-[#C9A227] hover:shadow-[0_14px_34px_rgba(15,32,64,0.08)]">
+              <article className="group h-full rounded-2xl border border-line bg-surface p-7 transition-all duration-300 ease-out hover:-translate-y-[2px] hover:border-gold hover:shadow-[0_14px_34px_rgba(0,0,0,0.4)]">
                 <div className="flex items-center justify-between">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#F8F7F3] text-[#0F2040] transition-colors duration-300 group-hover:bg-[#0F2040] group-hover:text-[#C9A227]">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-surface-2 text-ink transition-colors duration-300 group-hover:bg-gold group-hover:text-navy-deep">
                     {service.icon}
                   </div>
-                  <span className="text-xs font-semibold tracking-widest text-[#C9A227]">
+                  <span className="text-xs font-semibold tracking-widest text-gold">
                     {service.number}
                   </span>
                 </div>
 
-                <h3 className="mt-6 text-xl font-semibold text-[#0F2040]">
+                <h3 className="mt-6 text-xl font-semibold text-ink">
                   {service.title}
                 </h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-[#526077]">
+                <p className="mt-2.5 text-sm leading-relaxed text-muted">
                   {service.description}
                 </p>
 
-                <ul className="mt-5 space-y-2 border-t border-[#0F2040]/8 pt-5">
+                <ul className="mt-5 space-y-2 border-t border-line pt-5">
                   {service.deliverables.map((item) => (
                     <li
                       key={item}
-                      className="flex items-center gap-2.5 text-xs font-medium text-[#0F2040]/80"
+                      className="flex items-center gap-2.5 text-xs font-medium text-ink/80"
                     >
-                      <span className="h-1.5 w-1.5 rounded-full bg-[#C9A227]" />
+                      <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-gold" />
                       {item}
                     </li>
                   ))}

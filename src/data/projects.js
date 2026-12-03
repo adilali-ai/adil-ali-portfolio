@@ -13,7 +13,11 @@
  * - outcome: Key measurable result or deliverable highlight
  * - image: Path to preview image in /public/projects/ (or external URL)
  * - tags: Array of 2–4 technologies or capabilities used
- * - link: Optional live URL or "#" if NDA / private
+ * - link: Live project URL (http…) — rendered as "View live project ↗" —
+ *   or "#contact" for NDA / private work — rendered on the card as an
+ *   explicit "Discuss a similar project →" anchor to #contact, never a
+ *   dead link. Do not put "#" or an empty link here: every card renders
+ *   its link visibly in SelectedWork.jsx.
  */
 
 export const projects = [

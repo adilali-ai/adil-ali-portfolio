@@ -23,10 +23,19 @@ export const metadata = {
   ],
 };
 
+// Runs synchronously while the HTML is parsed, before first paint, so a
+// stored light-theme choice is applied with no flash and no hydration
+// mismatch (Next.js "Preventing Flash Before Hydration" guide). Dark is
+// the default: no class is added unless the stored choice is "light".
+const themeScript = `(function(){try{var t=localStorage.getItem('adil-ali-theme');if(t==='light'){document.documentElement.classList.add('light');}}catch(e){}})();`;
+
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${plusJakarta.variable} h-full`}>
-      <body className="min-h-full flex flex-col bg-[#F8F7F3] text-[#0F2040] selection:bg-[#C9A227]/20 selection:text-[#0F2040]">
+    <html lang="en" className={`${plusJakarta.variable} h-full`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
+      <body className="min-h-full flex flex-col bg-bg text-ink selection:bg-gold/40 selection:text-ink">
         {children}
       </body>
     </html>
