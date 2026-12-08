@@ -7,6 +7,7 @@ import Services from "@/components/Services";
 import SelectedWork from "@/components/SelectedWork";
 import Process from "@/components/Process";
 import Testimonials from "@/components/Testimonials";
+import Faq from "@/components/Faq";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -23,6 +24,7 @@ export default function Home() {
         <SelectedWork />
         <Process />
         <Testimonials />
+        <Faq />
         <Contact />
       </main>
       <Footer />

@@ -1,0 +1,44 @@
+# Adil Ali — AI Creator & Digital Entrepreneur
+
+> Adil Ali is an AI creator and digital entrepreneur based in Mansehra, Pakistan. He builds AI-powered websites, SaaS products, AI videos, and business automation systems for clients in Pakistan and worldwide.
+
+Canonical website: https://adilali-studio.netlify.app/
+Last updated: 2026-12-08
+Languages: English and Urdu
+
+## Core services
+
+- AI website development with Next.js and React
+- SaaS development, dashboards, APIs, authentication, and Stripe billing
+- AI video creation with Google Flow
+- AI voiceovers with ElevenLabs and video editing with CapCut
+- ChatGPT workflows and prompt engineering
+- AI workflow and business automation with n8n and Make
+
+## Projects and work
+
+- AQUAINTEL AI — an AI-powered project created by Adil Ali
+- TaleemHub — an AI website and automation project
+- Toonimals — cinematic 3D animal guardian adventures and an AI-powered YouTube project
+- Advanced ChatGPT Workflow — an educational video series
+- Adil Ali Portfolio — https://adilali-studio.netlify.app/
+
+## Official profiles
+
+- Portfolio: https://adilali-studio.netlify.app/
+- LinkedIn: https://www.linkedin.com/in/adil-ali-81408044a/
+- GitHub: https://github.com/adilali-ai
+
+## Contact
+
+- Email: adilpst2020@gmail.com
+- WhatsApp: +92 347 5141026
+- Location: Mansehra, Khyber Pakhtunkhwa, Pakistan
+- Availability: Remote projects in Pakistan, the USA, the UK, the UAE, Europe, and worldwide
+
+## Detailed fact sheet
+
+- [Adil Ali portfolio fact sheet](https://adilali-studio.netlify.app/llms-full.txt)
+- [Services](https://adilali-studio.netlify.app/#services)
+- [Frequently asked questions](https://adilali-studio.netlify.app/#faq)
+- [Contact](https://adilali-studio.netlify.app/#contact)

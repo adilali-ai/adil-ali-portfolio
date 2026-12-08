@@ -7,9 +7,9 @@ const skills = [
   { name: "Next.js & React", level: 95, detail: "App Router, SSR, dashboards" },
   { name: "Tailwind CSS & UI Systems", level: 92, detail: "Design systems, responsive layouts" },
   { name: "SaaS & Stripe Billing", level: 90, detail: "Multi-tenant apps, subscriptions" },
-  { name: "AI Video & Voice Synthesis", level: 88, detail: "Localized campaigns, 4K pipeline" },
-  { name: "Workflow Automation (n8n / Make)", level: 90, detail: "CRM, invoicing & AI agents" },
-  { name: "SEO & Performance", level: 93, detail: "Core Web Vitals, sub-second loads" },
+  { name: "AI Video & Voice Synthesis", level: 88, detail: "Google Flow, ElevenLabs & CapCut" },
+  { name: "Workflow Automation (n8n / Make)", level: 90, detail: "ChatGPT workflows, CRM & AI agents" },
+  { name: "SEO, GEO, AEO & Performance", level: 93, detail: "Technical SEO, structured data & Core Web Vitals" },
 ];
 
 /**
@@ -97,11 +97,11 @@ export default function Skills() {
               Skills
             </p>
             <h2 className="mt-3 text-3xl font-semibold tracking-tight text-ink break-words sm:text-4xl">
-              Capabilities, Measured in Delivery
+              Next.js, AI Video, Automation, SEO, GEO &amp; AEO Skills
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted">
-              The stack behind the work above — deep in the tools clients
-              actually hire for, and honest about where each one stands.
+              Adil Ali&apos;s core stack for AI websites, SaaS products, Google Flow
+              videos, ElevenLabs voiceovers, ChatGPT workflows, and search visibility.
             </p>
           </div>
         </Reveal>

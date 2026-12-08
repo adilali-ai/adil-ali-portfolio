@@ -16,7 +16,7 @@ export default function Footer() {
                   Adil Ali
                 </p>
                 <p className="text-xs break-words text-white/65">
-                  Web Developer &amp; SaaS Builder · AI Video Creator · Automation Specialist
+                  AI Creator · Next.js Developer · SaaS Builder · Automation Specialist
                 </p>
               </div>
             </div>
@@ -41,6 +41,9 @@ export default function Footer() {
             <a href="#testimonials" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               Testimonials
             </a>
+            <a href="#faq" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
+              FAQ
+            </a>
             <a href="#contact" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               Contact
             </a>
@@ -48,7 +51,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-8 flex flex-col gap-4 text-xs text-white/60 sm:flex-row sm:items-center sm:justify-between">
-          <p className="break-words">© 2026 Adil Ali. Based in Pakistan · Serving Clients Worldwide.</p>
+          <p className="break-words">© 2026 Adil Ali. AI Creator in Mansehra, Pakistan · Serving Clients Worldwide.</p>
           <div className="flex min-w-0 flex-wrap items-center gap-x-5 gap-y-2">
             <a
               href="mailto:adilpst2020@gmail.com"
@@ -63,6 +66,22 @@ export default function Footer() {
               className="inline-flex min-h-11 items-center transition-colors duration-300 hover:text-gold"
             >
               WhatsApp: +923475141026
+            </a>
+            <a
+              href="https://www.linkedin.com/in/adil-ali-81408044a/"
+              target="_blank"
+              rel="me noopener noreferrer"
+              className="inline-flex min-h-11 items-center transition-colors duration-300 hover:text-gold"
+            >
+              LinkedIn
+            </a>
+            <a
+              href="https://github.com/adilali-ai"
+              target="_blank"
+              rel="me noopener noreferrer"
+              className="inline-flex min-h-11 items-center transition-colors duration-300 hover:text-gold"
+            >
+              GitHub
             </a>
           </div>
         </div>

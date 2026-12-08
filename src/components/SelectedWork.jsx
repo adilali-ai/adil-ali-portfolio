@@ -119,8 +119,9 @@ export default function SelectedWork() {
                   <div className="relative aspect-[16/10] w-full overflow-hidden bg-surface-2">
                     <Image
                       src={project.image}
-                      alt={project.title}
+                      alt={`${project.title} — ${project.category} portfolio project by Adil Ali`}
                       fill
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                       unoptimized
                       className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.07]"
                     />

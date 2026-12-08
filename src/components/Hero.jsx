@@ -3,7 +3,8 @@
 import { useEffect, useState } from "react";
 
 const ROLES = [
-  "Web Developer",
+  "AI Creator",
+  "Next.js Developer",
   "SaaS Builder",
   "AI Video Creator",
   "Automation Specialist",
@@ -85,11 +86,11 @@ export default function Hero() {
           <div className="animate-hero-fade">
             <span className="inline-flex max-w-full items-center gap-2 rounded-full border border-line bg-surface px-3.5 py-1.5 text-xs font-medium tracking-wide text-ink">
               <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-gold" />
-              <span className="min-w-0 break-words">Based in Pakistan · Working with Clients Worldwide</span>
+              <span className="min-w-0 break-words">AI Creator in Mansehra, Pakistan · Working Worldwide</span>
             </span>
 
             <h1 className="mt-6 text-[1.9rem] font-semibold leading-[1.15] tracking-tight text-ink break-words sm:text-5xl sm:leading-[1.12] lg:text-[54px]">
-              Digital Products, AI Video &amp; Automation Built for Global Scale.
+              Adil Ali Builds AI Websites, SaaS, AI Video &amp; Automation.
             </h1>
 
             {/* Gold line grows under heading */}
@@ -101,15 +102,15 @@ export default function Hero() {
             <p className="mt-5 min-h-7 text-lg font-semibold text-gold sm:text-xl" aria-live="polite">
               {text}
               <span className="typewriter-caret" aria-hidden="true">|</span>
-              <span className="sr-only">Web Developer, SaaS Builder, AI Video Creator, Automation Specialist</span>
+              <span className="sr-only">AI Creator, Next.js Developer, SaaS Builder, AI Video Creator, Automation Specialist</span>
             </p>
           </div>
 
           <p className="animate-hero-fade-delay mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
-            I&apos;m <strong className="font-semibold text-ink">Adil Ali</strong> — a Web
-            Developer &amp; SaaS Builder, AI Video Creator, and Automation Specialist partnering
-            with founders and teams across the USA, UK, UAE, and Europe to ship high-trust
-            software and intelligent workflows.
+            <strong className="font-semibold text-ink">Adil Ali</strong> is an AI
+            creator and Next.js developer based in Mansehra, Pakistan. He builds
+            AI-powered websites, SaaS products, AI videos, and business automation
+            for clients in Pakistan, the USA, the UK, the UAE, Europe, and worldwide.
           </p>
 
           <div className="animate-hero-fade-delay-2 mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
@@ -143,23 +144,23 @@ export default function Hero() {
                 </p>
               </div>
               <span className="shrink-0 rounded-md bg-surface-2 px-2.5 py-1 text-xs font-medium text-ink">
-                Available Q4
+                Remote Projects
               </span>
             </div>
 
             <div className="mt-5 space-y-4">
               {[
                 {
-                  title: "Web & SaaS Engineering",
-                  desc: "Next.js platforms, Stripe billing, dashboards, and scalable APIs.",
+                  title: "AI Websites & SaaS Development",
+                  desc: "Next.js websites, SaaS dashboards, Stripe billing, and scalable APIs.",
                 },
                 {
-                  title: "AI Video Production",
-                  desc: "Executive explainers, localized campaigns, and studio-grade AI media.",
+                  title: "AI Video & Voiceover Creation",
+                  desc: "Google Flow videos, ElevenLabs voiceovers, and CapCut editing.",
                 },
                 {
-                  title: "Business Automation",
-                  desc: "n8n, Make, and AI agents eliminating repetitive manual operations.",
+                  title: "AI Workflow Automation",
+                  desc: "n8n, Make, ChatGPT workflows, and AI agents for repetitive operations.",
                 },
               ].map((item) => (
                 <div

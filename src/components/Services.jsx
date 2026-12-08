@@ -3,13 +3,13 @@ import Reveal from "./Reveal";
 const services = [
   {
     number: "01",
-    title: "Website Development",
+    title: "AI Website Development with Next.js",
     description:
-      "Fast, conversion-focused corporate websites and landing pages engineered with Next.js, semantic SEO, and refined responsive design.",
+      "Fast, responsive, search-friendly AI websites and landing pages engineered with Next.js, React, technical SEO, GEO, AEO, and structured data.",
     deliverables: [
-      "Custom Next.js & React builds",
-      "Technical SEO & Core Web Vitals",
-      "Editorial & corporate UI systems",
+      "Custom Next.js & React websites",
+      "SEO, GEO, AEO & Core Web Vitals",
+      "Responsive UI & conversion-focused design",
     ],
     icon: (
       <svg className="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
@@ -20,9 +20,9 @@ const services = [
   },
   {
     number: "02",
-    title: "SaaS Building",
+    title: "SaaS Development & Stripe Billing",
     description:
-      "Full-stack web applications built for scale — from MVP architecture and authentication to Stripe billing and client dashboards.",
+      "Full-stack SaaS products and web applications, from MVP architecture and authentication to Stripe subscriptions, APIs, and client dashboards.",
     deliverables: [
       "Multi-tenant SaaS architecture",
       "Stripe subscriptions & webhooks",
@@ -37,13 +37,13 @@ const services = [
   },
   {
     number: "03",
-    title: "AI Video Creation",
+    title: "AI Video Creation & Voiceovers",
     description:
-      "Studio-quality AI brand films, product explainers, and multilingual video assets that scale your message without production bottlenecks.",
+      "AI promotional, educational, and social videos created with Google Flow, ElevenLabs voiceovers, prompt engineering, and CapCut editing.",
     deliverables: [
-      "AI presenter & voice synthesis",
-      "Multilingual localization (EN/AR)",
-      "Product & ad creative pipelines",
+      "Google Flow AI video generation",
+      "ElevenLabs AI voiceovers",
+      "CapCut editing & social video formats",
     ],
     icon: (
       <svg className="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
@@ -54,13 +54,13 @@ const services = [
   },
   {
     number: "04",
-    title: "Workflow Automation",
+    title: "AI Workflow & Business Automation",
     description:
-      "Reliable automation systems connecting your CRM, email, billing, and AI agents so your team reclaims dozens of hours every week.",
+      "Practical automation systems connecting ChatGPT, CRM, email, spreadsheets, billing, and AI agents to reduce repetitive manual work.",
     deliverables: [
-      "n8n, Make & Zapier orchestration",
-      "AI lead qualification & routing",
-      "CRM, Slack & invoicing sync",
+      "n8n & Make workflow automation",
+      "AI lead handling & routing",
+      "CRM, email & notification sync",
     ],
     icon: (
       <svg className="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
@@ -83,11 +83,11 @@ export default function Services() {
               Services
             </p>
             <h2 className="mt-3 text-3xl font-semibold tracking-tight text-ink break-words sm:text-4xl">
-              Focused Capabilities for Modern Businesses
+              AI Website, SaaS, Video & Automation Services
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted">
-              Four specialized disciplines designed to launch products faster, elevate
-              brand authority, and automate repetitive operations.
+              Hire Adil Ali for Next.js websites, SaaS development, AI video creation,
+              ChatGPT workflows, and business automation — remotely from Pakistan.
             </p>
           </div>
         </Reveal>

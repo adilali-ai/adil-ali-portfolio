@@ -23,25 +23,31 @@ export default function About() {
           <div className="grid gap-12 lg:grid-cols-12 lg:items-start">
             <div className="min-w-0 lg:col-span-5">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">
-                About Adil Ali
+                AI Creator in Pakistan
               </p>
               <h2 className="mt-3 text-3xl font-semibold tracking-tight text-ink break-words sm:text-4xl">
-                Built on Precision, Reliability, and Modern Craft.
+                About Adil Ali, AI Creator &amp; Digital Entrepreneur
               </h2>
               <div className="mt-5 h-[2px] w-16 bg-gold" />
             </div>
 
             <div className="min-w-0 space-y-5 text-base leading-relaxed text-muted lg:col-span-7">
               <p>
-                Based in Pakistan and partnering with international founders, agencies, and
-                growing enterprises worldwide, I bridge the gap between clean software
-                engineering, persuasive AI media, and operational automation.
+                Adil Ali is an AI creator and digital entrepreneur based in Mansehra,
+                Khyber Pakhtunkhwa, Pakistan. He combines Next.js development, SaaS
+                building, AI video production, and workflow automation to help founders,
+                educators, creators, and businesses launch practical digital products.
               </p>
               <p>
-                Whether you need a corporate web presence that converts enterprise buyers,
-                a multi-tenant SaaS product ready for recurring revenue, studio-grade AI
-                video campaigns, or hands-free backend workflows, I deliver calm,
-                predictable execution from architecture to launch.
+                His genuine projects include AQUAINTEL AI, TaleemHub, Toonimals, and an
+                Advanced ChatGPT Workflow educational video series. His core tools include
+                Next.js, React, Google Flow, ElevenLabs, CapCut, ChatGPT, n8n, and Make.
+              </p>
+              <p>
+                Whether you need an AI-powered website, a SaaS product with dashboards and
+                Stripe billing, an AI video with professional voiceover, or automation for
+                repetitive business tasks, Adil works remotely with clients in Pakistan and
+                worldwide.
               </p>
 
               <div className="grid gap-4 pt-4 sm:grid-cols-3">

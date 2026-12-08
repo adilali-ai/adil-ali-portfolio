@@ -1,0 +1,99 @@
+# Adil Ali Portfolio — Fact Sheet
+
+> Adil Ali is an AI creator and digital entrepreneur based in Mansehra, Khyber Pakhtunkhwa, Pakistan. He builds AI-powered websites, SaaS products, AI videos, and business automation systems for clients in Pakistan and worldwide.
+
+Canonical URL: https://adilali-studio.netlify.app/
+Last updated: 2026-12-08
+
+## Identity
+
+- Name: Adil Ali
+- Roles: AI Creator, Digital Entrepreneur, Next.js Developer, SaaS Builder, AI Video Creator, Automation Specialist
+- Location: Mansehra, Khyber Pakhtunkhwa, Pakistan
+- Languages: English and Urdu
+- Official LinkedIn: https://www.linkedin.com/in/adil-ali-81408044a/
+- Official GitHub: https://github.com/adilali-ai
+
+## Services
+
+### AI website development
+
+Adil Ali builds responsive, search-friendly AI-powered websites and landing pages with Next.js and React. Website work can include technical SEO, structured data, responsive design, dashboards, and conversion-focused contact flows.
+
+### SaaS development
+
+Adil Ali builds SaaS products and web applications with modern interfaces, dashboards, APIs, authentication, subscriptions, and Stripe billing where a project requires them.
+
+### AI video and voiceover
+
+Adil Ali creates AI videos with Google Flow, voiceovers with ElevenLabs, and edits promotional, educational, and social videos with CapCut.
+
+### ChatGPT workflows and prompt engineering
+
+Adil Ali designs practical ChatGPT workflows and prompts for content, education, research, and business operations.
+
+### Business automation
+
+Adil Ali designs AI and workflow automation for repetitive tasks, including lead handling, content workflows, CRM updates, notifications, and connections between tools such as n8n, Make, email, and spreadsheets.
+
+## Genuine projects
+
+- AQUAINTEL AI: an AI-powered project created by Adil Ali.
+- TaleemHub: an AI website and automation project.
+- Toonimals: cinematic 3D animal guardian adventures and an AI-powered YouTube project.
+- Advanced ChatGPT Workflow: an educational video series.
+- Personal portfolio: https://adilali-studio.netlify.app/
+
+## Skills and tools
+
+- Next.js and React
+- Tailwind CSS and responsive UI systems
+- SaaS architecture and Stripe billing
+- Google Flow AI video generation
+- ElevenLabs AI voice generation
+- CapCut video editing
+- ChatGPT workflows and prompt engineering
+- n8n and Make workflow automation
+- Technical SEO, structured data, and web performance
+
+## Frequently asked questions
+
+### Who is Adil Ali?
+
+Adil Ali is an AI creator and digital entrepreneur based in Mansehra, Pakistan. He builds AI-powered websites, SaaS products, AI videos, and business automation systems for clients in Pakistan and worldwide.
+
+### What services does Adil Ali offer?
+
+Adil Ali offers AI website development with Next.js, SaaS development, AI video creation, AI voiceovers, ChatGPT workflows, prompt engineering, and workflow automation with tools such as n8n and Make.
+
+### Can I hire Adil Ali for a Next.js website or SaaS product?
+
+Yes. Adil Ali builds responsive Next.js websites and SaaS products with modern interfaces, dashboards, APIs, authentication, and Stripe billing where a project requires them.
+
+### Does Adil Ali create AI videos and voiceovers?
+
+Yes. Adil Ali creates AI videos with Google Flow, voiceovers with ElevenLabs, and edits social and promotional videos with CapCut for creators, educators, and businesses.
+
+### What business automation services are available?
+
+Adil Ali designs AI and workflow automation for repetitive business tasks, including lead handling, content workflows, CRM updates, notifications, and connections between tools such as n8n, Make, email, and spreadsheets.
+
+### Which projects has Adil Ali created?
+
+Adil Ali's projects include AQUAINTEL AI, TaleemHub, Toonimals, an Advanced ChatGPT Workflow educational video series, and this personal portfolio website.
+
+### Where is Adil Ali based, and does he work remotely?
+
+Adil Ali is based in Mansehra, Khyber Pakhtunkhwa, Pakistan, and works remotely with clients in Pakistan, the USA, the UK, the UAE, Europe, and other international markets.
+
+### How can I contact Adil Ali about a project?
+
+You can contact Adil Ali by email at adilpst2020@gmail.com or on WhatsApp at +92 347 5141026 with a short description of your website, SaaS, AI video, or automation project.
+
+## Contact
+
+- Website: https://adilali-studio.netlify.app/
+- Email: adilpst2020@gmail.com
+- WhatsApp: +92 347 5141026
+- Location: Mansehra, Khyber Pakhtunkhwa, Pakistan
+- Service area: Pakistan and remote clients worldwide

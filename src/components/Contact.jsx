@@ -10,7 +10,7 @@ export default function Contact() {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
-    service: "Website Development",
+    service: "AI Website Development with Next.js",
     message: "",
   });
   const [submitted, setSubmitted] = useState(false);
@@ -43,11 +43,11 @@ export default function Contact() {
                 Contact
               </p>
               <h2 className="mt-3 text-3xl font-semibold tracking-tight text-ink break-words sm:text-4xl">
-                Let&apos;s Discuss Your Next Project.
+                Hire Adil Ali for Your Next AI Project
               </h2>
               <p className="mt-4 text-base leading-relaxed text-muted">
-                Share your goals, timeline, or automation challenge. I respond to all
-                international inquiries within one business day.
+                Share your AI website, SaaS, AI video, or automation goals and timeline.
+                Adil Ali works remotely from Pakistan with clients worldwide.
               </p>
 
               {/* Prominent WhatsApp CTA */}
@@ -107,7 +107,7 @@ export default function Contact() {
                     Location &amp; Coverage
                   </p>
                   <p className="mt-1 text-sm text-ink">
-                    Pakistan · Serving USA, UK, UAE &amp; Global Clients
+                    Mansehra, Pakistan · Serving USA, UK, UAE &amp; Global Clients
                   </p>
                 </div>
               </div>
@@ -183,10 +183,11 @@ export default function Contact() {
                     onChange={handleChange}
                     className={inputClass}
                   >
-                    <option value="Website Development">Website Development</option>
-                    <option value="SaaS Building">SaaS Building</option>
-                    <option value="AI Video Creation">AI Video Creation</option>
-                    <option value="Workflow Automation">Workflow Automation</option>
+                    <option value="AI Website Development with Next.js">AI Website Development with Next.js</option>
+                    <option value="SaaS Development">SaaS Development</option>
+                    <option value="AI Video Creation & Voiceover">AI Video Creation &amp; Voiceover</option>
+                    <option value="AI Workflow & Business Automation">AI Workflow &amp; Business Automation</option>
+                    <option value="SEO, GEO & AEO">SEO, GEO &amp; AEO</option>
                     <option value="Full Digital Package">Full Digital Package</option>
                   </select>
                 </div>

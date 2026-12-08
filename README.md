@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Adil Ali Portfolio — AI Websites, SaaS, AI Video & Automation
 
-## Getting Started
+Official portfolio of **Adil Ali**, an AI creator and digital entrepreneur based in Mansehra, Pakistan.
 
-First, run the development server:
+Live website: https://adilali-studio.netlify.app/
+
+Adil Ali builds AI-powered websites with Next.js, SaaS products, AI videos with Google Flow, voiceovers with ElevenLabs, ChatGPT workflows, and business automation with n8n and Make for clients in Pakistan and worldwide.
+
+## SEO, GEO and AEO
+
+This Next.js portfolio includes:
+
+- Keyword-focused title, description, headings, services, and FAQ content
+- Canonical URL, Open Graph, Twitter/X cards, and a 1200×630 social image
+- `robots.txt` with search and AI crawler access
+- `sitemap.xml` with the canonical homepage and social image
+- Schema.org JSON-LD for `ProfilePage`, `Person`, `WebSite`, `ProfessionalService`, `FAQPage`, and `BreadcrumbList`
+- `llms.txt` and `llms-full.txt` fact sheets for AI systems
+- Visible answer-first FAQ content for answer engines
+
+## Development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 to view the site locally.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Verification
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npm run build
+```
 
-## Learn More
+## Deployment
 
-To learn more about Next.js, take a look at the following resources:
+The source is hosted on GitHub and the production website is deployed on Netlify from the `main` branch:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+https://adilali-studio.netlify.app/
