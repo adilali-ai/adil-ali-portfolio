@@ -78,24 +78,18 @@ export const metadata = {
     title: siteTitle,
     description: siteDescription,
   },
-  ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ||
-  process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
-    ? {
-        verification: {
-          ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
-            ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
-            : {}),
-          ...(process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
-            ? {
-                other: {
-                  "msvalidate.01":
-                    process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION,
-                },
-              }
-            : {}),
-        },
-      }
-    : {}),
+  verification: {
+    google:
+      process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ||
+      "SA-iZwoz_uuyPFXkmz65yRv98OjOzgkmRaLjToOpWLc",
+    ...(process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+      ? {
+          other: {
+            "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION,
+          },
+        }
+      : {}),
+  },
   other: {
     "geo.region": "PK-KP",
     "geo.placename": "Mansehra, Pakistan",
