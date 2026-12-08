@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Reveal from "./Reveal";
 
 export default function Footer() {
@@ -23,32 +24,47 @@ export default function Footer() {
           </div>
 
           <nav className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/75" aria-label="Footer">
-            <a href="#about" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
+            <Link href="/#about" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               About
-            </a>
-            <a href="#skills" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
+            </Link>
+            <Link href="/#skills" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               Skills
-            </a>
-            <a href="#services" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
+            </Link>
+            <Link href="/#services" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               Services
-            </a>
-            <a href="#work" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
+            </Link>
+            <Link href="/#work" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               Work
-            </a>
-            <a href="#process" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
+            </Link>
+            <Link href="/#process" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               Process
-            </a>
-            <a href="#testimonials" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
+            </Link>
+            <Link href="/#testimonials" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               Testimonials
-            </a>
-            <a href="#faq" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
+            </Link>
+            <Link href="/#faq" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               FAQ
-            </a>
-            <a href="#contact" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
+            </Link>
+            <Link href="/#contact" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               Contact
-            </a>
+            </Link>
           </nav>
         </div>
+
+        <nav className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/75" aria-label="Services">
+          <Link href="/ai-website-development-pakistan/" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
+            AI Website Development in Pakistan
+          </Link>
+          <Link href="/nextjs-saas-development/" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
+            Next.js SaaS Development
+          </Link>
+          <Link href="/ai-video-creation-services/" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
+            AI Video Creation Services
+          </Link>
+          <Link href="/ai-automation-services/" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
+            AI Automation Services
+          </Link>
+        </nav>
 
         <div className="mt-8 flex flex-col gap-4 text-xs text-white/60 sm:flex-row sm:items-center sm:justify-between">
           <p className="break-words">© 2026 Adil Ali. AI Creator in Mansehra, Pakistan · Serving Clients Worldwide.</p>

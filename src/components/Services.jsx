@@ -1,8 +1,10 @@
+import Link from "next/link";
 import Reveal from "./Reveal";
 
 const services = [
   {
     number: "01",
+    href: "/ai-website-development-pakistan/",
     title: "AI Website Development with Next.js",
     description:
       "Fast, responsive, search-friendly AI websites and landing pages engineered with Next.js, React, technical SEO, GEO, AEO, and structured data.",
@@ -20,6 +22,7 @@ const services = [
   },
   {
     number: "02",
+    href: "/nextjs-saas-development/",
     title: "SaaS Development & Stripe Billing",
     description:
       "Full-stack SaaS products and web applications, from MVP architecture and authentication to Stripe subscriptions, APIs, and client dashboards.",
@@ -37,6 +40,7 @@ const services = [
   },
   {
     number: "03",
+    href: "/ai-video-creation-services/",
     title: "AI Video Creation & Voiceovers",
     description:
       "AI promotional, educational, and social videos created with Google Flow, ElevenLabs voiceovers, prompt engineering, and CapCut editing.",
@@ -54,6 +58,7 @@ const services = [
   },
   {
     number: "04",
+    href: "/ai-automation-services/",
     title: "AI Workflow & Business Automation",
     description:
       "Practical automation systems connecting ChatGPT, CRM, email, spreadsheets, billing, and AI agents to reduce repetitive manual work.",
@@ -123,6 +128,12 @@ export default function Services() {
                     </li>
                   ))}
                 </ul>
+                <Link
+                  href={service.href}
+                  className="mt-5 inline-block text-sm font-semibold text-gold transition-colors duration-300 hover:text-gold-soft"
+                >
+                  View service →
+                </Link>
               </article>
             </Reveal>
           ))}

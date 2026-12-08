@@ -1,16 +1,18 @@
 "use client";
 
+import Link from "next/link";
+
 import { useEffect, useState } from "react";
 import ThemeToggle from "./ThemeToggle";
 
 const navLinks = [
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
-  { label: "Services", href: "#services" },
-  { label: "Work", href: "#work" },
-  { label: "Process", href: "#process" },
-  { label: "Testimonials", href: "#testimonials" },
-  { label: "Contact", href: "#contact" },
+  { label: "About", href: "/#about" },
+  { label: "Skills", href: "/#skills" },
+  { label: "Services", href: "/#services" },
+  { label: "Work", href: "/#work" },
+  { label: "Process", href: "/#process" },
+  { label: "Testimonials", href: "/#testimonials" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 export default function Navbar() {
@@ -36,8 +38,8 @@ export default function Navbar() {
     >
       <div className="mx-auto flex max-w-6xl min-w-0 items-center justify-between gap-3 px-4 py-3 sm:px-6 sm:py-4">
         {/* Brand Wordmark */}
-        <a
-          href="#top"
+        <Link
+          href="/#top"
           className="group flex min-w-0 items-center gap-3 text-ink focus:outline-none"
         >
           <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-gold text-sm font-semibold tracking-wider text-navy-deep transition-colors duration-300 group-hover:bg-gold-soft">
@@ -51,31 +53,31 @@ export default function Navbar() {
               Web · SaaS · AI · Automation
             </span>
           </span>
-        </a>
+        </Link>
 
         {/* Desktop Nav */}
         <nav className="hidden items-center gap-7 md:flex" aria-label="Primary">
           {navLinks.map((link) => (
-            <a
+            <Link
               key={link.href}
               href={link.href}
               className="group relative py-1 text-sm font-medium text-ink/80 transition-colors duration-300 hover:text-ink"
             >
               {link.label}
               <span className="absolute bottom-0 left-0 h-[1.5px] w-full origin-left scale-x-0 bg-gold transition-transform duration-300 ease-out group-hover:scale-x-100" />
-            </a>
+            </Link>
           ))}
         </nav>
 
         {/* Theme toggle + CTA + Mobile Toggle */}
         <div className="flex shrink-0 items-center gap-2 sm:gap-3">
           <ThemeToggle />
-          <a
-            href="#contact"
+          <Link
+            href="/#contact"
             className="btn-anim hidden min-h-11 items-center rounded-lg bg-gold px-4 py-2.5 text-sm font-semibold text-navy-deep transition-colors duration-300 hover:bg-gold-soft md:inline-flex"
           >
             Start a Project
-          </a>
+          </Link>
 
           <button
             type="button"
@@ -107,22 +109,22 @@ export default function Navbar() {
         <div className="max-h-[calc(100dvh-4.5rem)] overflow-y-auto border-t border-line bg-surface px-4 py-4 sm:px-6 md:hidden">
           <nav className="flex flex-col gap-1" aria-label="Mobile">
             {navLinks.map((link) => (
-              <a
+              <Link
                 key={link.href}
                 href={link.href}
                 onClick={() => setMenuOpen(false)}
                 className="flex min-h-11 items-center rounded-md px-2 py-2 text-sm font-medium text-ink/85 transition-colors duration-200 hover:text-gold"
               >
                 {link.label}
-              </a>
+              </Link>
             ))}
-            <a
-              href="#contact"
+            <Link
+              href="/#contact"
               onClick={() => setMenuOpen(false)}
               className="btn-anim mt-2 inline-flex min-h-11 items-center justify-center rounded-lg bg-gold px-4 py-2.5 text-sm font-semibold text-navy-deep transition-colors duration-300 hover:bg-gold-soft"
             >
               Start a Project
-            </a>
+            </Link>
           </nav>
         </div>
       )}

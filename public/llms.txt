@@ -42,3 +42,9 @@ Languages: English and Urdu
 - [Services](https://adilali-studio.netlify.app/#services)
 - [Frequently asked questions](https://adilali-studio.netlify.app/#faq)
 - [Contact](https://adilali-studio.netlify.app/#contact)
+
+## Service pages
+- AI Website Development in Pakistan: https://adilali-studio.netlify.app/ai-website-development-pakistan/
+- Next.js SaaS Development Services: https://adilali-studio.netlify.app/nextjs-saas-development/
+- AI Video Creation Services: https://adilali-studio.netlify.app/ai-video-creation-services/
+- AI Automation Services: https://adilali-studio.netlify.app/ai-automation-services/

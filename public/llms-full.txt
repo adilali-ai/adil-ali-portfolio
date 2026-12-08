@@ -97,3 +97,9 @@ You can contact Adil Ali by email at adilpst2020@gmail.com or on WhatsApp at +92
 - WhatsApp: +92 347 5141026
 - Location: Mansehra, Khyber Pakhtunkhwa, Pakistan
 - Service area: Pakistan and remote clients worldwide
+
+## Service pages
+- AI Website Development in Pakistan: https://adilali-studio.netlify.app/ai-website-development-pakistan/
+- Next.js SaaS Development Services: https://adilali-studio.netlify.app/nextjs-saas-development/
+- AI Video Creation Services: https://adilali-studio.netlify.app/ai-video-creation-services/
+- AI Automation Services: https://adilali-studio.netlify.app/ai-automation-services/

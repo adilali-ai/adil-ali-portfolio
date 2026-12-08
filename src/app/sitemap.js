@@ -1,4 +1,5 @@
 import { siteUpdatedAt, siteUrl } from "@/lib/seo";
+import { servicePages } from "@/data/services";
 
 export default function sitemap() {
   return [
@@ -15,5 +16,17 @@ export default function sitemap() {
         },
       },
     },
+    ...servicePages.map((service) => ({
+      url: `${siteUrl}/${service.slug}/`,
+      lastModified: new Date(`${siteUpdatedAt}T00:00:00.000Z`),
+      changeFrequency: "monthly",
+      priority: 0.9,
+      alternates: {
+        languages: {
+          en: `${siteUrl}/${service.slug}/`,
+          "x-default": `${siteUrl}/${service.slug}/`,
+        },
+      },
+    })),
   ];
 }
