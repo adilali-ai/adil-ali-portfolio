@@ -1,11 +1,12 @@
 import { faqs } from "@/data/faqs";
+import { certificates } from "@/data/certificates";
 
 export const siteUrl = "https://adilali-studio.netlify.app";
 export const siteName = "Adil Ali Portfolio";
 export const siteTitle = "Adil Ali | AI Websites, SaaS, AI Video & Automation";
 export const siteDescription =
   "Adil Ali is an AI creator and Next.js developer in Pakistan building AI websites, SaaS products, AI videos and business automation for clients worldwide.";
-export const siteUpdatedAt = "2026-12-08";
+export const siteUpdatedAt = "2026-12-09";
 
 export const keywords = [
   "Adil Ali",
@@ -147,6 +148,16 @@ export const structuredData = {
         "https://www.linkedin.com/in/adil-ali-81408044a/",
         "https://github.com/adilali-ai",
       ],
+      hasCredential: certificates.map((certificate) => ({
+        "@type": "EducationalOccupationalCredential",
+        name: certificate.name,
+        credentialCategory: certificate.type,
+        recognizedBy: {
+          "@type": "Organization",
+          name: "Google",
+        },
+        url: certificate.verifyUrl,
+      })),
       subjectOf: [
         {
           "@type": "CreativeWork",

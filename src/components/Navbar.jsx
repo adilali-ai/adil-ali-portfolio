@@ -10,6 +10,7 @@ const navLinks = [
   { label: "Skills", href: "/#skills" },
   { label: "Services", href: "/#services" },
   { label: "Work", href: "/#work" },
+  { label: "Certificates", href: "/#certificates" },
   { label: "Process", href: "/#process" },
   { label: "Testimonials", href: "/#testimonials" },
   { label: "Contact", href: "/#contact" },
@@ -56,7 +57,7 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden items-center gap-7 md:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-6 lg:flex xl:gap-7" aria-label="Primary">
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -74,7 +75,7 @@ export default function Navbar() {
           <ThemeToggle />
           <Link
             href="/#contact"
-            className="btn-anim hidden min-h-11 items-center rounded-lg bg-gold px-4 py-2.5 text-sm font-semibold text-navy-deep transition-colors duration-300 hover:bg-gold-soft md:inline-flex"
+            className="btn-anim hidden min-h-11 items-center rounded-lg bg-gold px-4 py-2.5 text-sm font-semibold text-navy-deep transition-colors duration-300 hover:bg-gold-soft lg:inline-flex"
           >
             Start a Project
           </Link>
@@ -82,7 +83,7 @@ export default function Navbar() {
           <button
             type="button"
             onClick={() => setMenuOpen((prev) => !prev)}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-line bg-surface text-ink transition-colors duration-200 hover:border-gold md:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-line bg-surface text-ink transition-colors duration-200 hover:border-gold lg:hidden"
             aria-label="Toggle navigation menu"
             aria-expanded={menuOpen}
           >
@@ -106,7 +107,7 @@ export default function Navbar() {
 
       {/* Mobile Drawer */}
       {menuOpen && (
-        <div className="max-h-[calc(100dvh-4.5rem)] overflow-y-auto border-t border-line bg-surface px-4 py-4 sm:px-6 md:hidden">
+        <div className="max-h-[calc(100dvh-4.5rem)] overflow-y-auto border-t border-line bg-surface px-4 py-4 sm:px-6 lg:hidden">
           <nav className="flex flex-col gap-1" aria-label="Mobile">
             {navLinks.map((link) => (
               <Link

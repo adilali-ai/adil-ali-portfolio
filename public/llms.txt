@@ -3,7 +3,7 @@
 > Adil Ali is an AI creator and digital entrepreneur based in Mansehra, Pakistan. He builds AI-powered websites, SaaS products, AI videos, and business automation systems for clients in Pakistan and worldwide.
 
 Canonical website: https://adilali-studio.netlify.app/
-Last updated: 2026-12-08
+Last updated: 2026-12-09
 Languages: English and Urdu
 
 ## Core services
@@ -22,6 +22,20 @@ Languages: English and Urdu
 - Toonimals — cinematic 3D animal guardian adventures and an AI-powered YouTube project
 - Advanced ChatGPT Workflow — an educational video series
 - Adil Ali Portfolio — https://adilali-studio.netlify.app/
+
+## Certificates
+
+Adil Ali has earned nine Google credentials on Coursera, each with a public verification link on the portfolio Certificates section (https://adilali-studio.netlify.app/#certificates):
+
+- Google AI Essentials (Specialization, Jun 2025)
+- Google Prompting Essentials (Specialization, Aug 2025)
+- Google IT Automation with Python (Professional Certificate, Sep 2025)
+- Google Advanced Data Analytics (Professional Certificate, Sep 2025)
+- Google Data Analytics (Professional Certificate, Sep 2025)
+- Google Business Intelligence (Professional Certificate, Sep 2025)
+- Google Digital Marketing & E-commerce (Professional Certificate, Sep 2025)
+- Google Project Management (Professional Certificate, Sep 2025)
+- Google Cybersecurity (Professional Certificate, Oct 2025)
 
 ## Official profiles
 

@@ -5,6 +5,7 @@ import About from "@/components/About";
 import Skills from "@/components/Skills";
 import Services from "@/components/Services";
 import SelectedWork from "@/components/SelectedWork";
+import Certificates from "@/components/Certificates";
 import Process from "@/components/Process";
 import Testimonials from "@/components/Testimonials";
 import Faq from "@/components/Faq";
@@ -22,6 +23,7 @@ export default function Home() {
         <Skills />
         <Services />
         <SelectedWork />
+        <Certificates />
         <Process />
         <Testimonials />
         <Faq />
