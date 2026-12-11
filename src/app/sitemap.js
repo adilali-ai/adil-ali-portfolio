@@ -30,6 +30,12 @@ export default function sitemap() {
       },
     })),
     {
+      url: `${siteUrl}/free-ai-website-audit/`,
+      lastModified: new Date(`${siteUpdatedAt}T00:00:00.000Z`),
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
       url: `${siteUrl}/blog/`,
       lastModified: new Date(`${siteUpdatedAt}T00:00:00.000Z`),
       changeFrequency: "weekly",

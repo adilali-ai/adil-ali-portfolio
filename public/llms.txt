@@ -69,3 +69,6 @@ Adil Ali has earned nine Google credentials on Coursera, each with a public veri
 - How AI Video Helps Small Businesses Get More Customers: https://adilali-studio.netlify.app/blog/ai-video-for-business-benefits/
 - 5 Business Tasks You Can Automate with n8n and AI: https://adilali-studio.netlify.app/blog/n8n-automation-save-time/
 - Next.js vs WordPress: Which Is Better for Your Business Website?: https://adilali-studio.netlify.app/blog/nextjs-vs-wordpress-business-website/
+
+## Free offer
+- Free AI Website Audit: https://adilali-studio.netlify.app/free-ai-website-audit/ — Adil Ali personally reviews a business website's speed, Google SEO, AI search readiness and conversion basics and sends a short report with priority fixes, free and with no obligation.
