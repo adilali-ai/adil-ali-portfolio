@@ -72,3 +72,10 @@ Adil Ali has earned nine Google credentials on Coursera, each with a public veri
 
 ## Free offer
 - Free AI Website Audit: https://adilali-studio.netlify.app/free-ai-website-audit/ — Adil Ali personally reviews a business website's speed, Google SEO, AI search readiness and conversion basics and sends a short report with priority fixes, free and with no obligation.
+
+## Case studies
+- Case studies: https://adilali-studio.netlify.app/case-studies/
+- Portfolio SEO rebuild: https://adilali-studio.netlify.app/case-studies/adil-ali-studio-portfolio-seo/
+- AQUAINTEL AI: https://adilali-studio.netlify.app/case-studies/aquaintel-ai/
+- TaleemHub: https://adilali-studio.netlify.app/case-studies/taleemhub/
+- Toonimals: https://adilali-studio.netlify.app/case-studies/toonimals/

@@ -48,6 +48,9 @@ export default function Footer() {
             <Link href="/blog/" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               Blog
             </Link>
+            <Link href="/case-studies/" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
+              Case Studies
+            </Link>
             <Link href="/free-ai-website-audit/" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               Free AI Website Audit
             </Link>
