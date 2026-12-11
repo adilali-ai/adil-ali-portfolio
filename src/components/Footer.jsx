@@ -93,7 +93,7 @@ export default function Footer() {
               WhatsApp: +923475141026
             </a>
             <a
-              href="https://www.linkedin.com/in/adil-ali-81408044a/"
+              href="https://www.linkedin.com/in/adilaliai/"
               target="_blank"
               rel="me noopener noreferrer"
               className="inline-flex min-h-11 items-center transition-colors duration-300 hover:text-gold"

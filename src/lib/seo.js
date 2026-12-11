@@ -145,7 +145,7 @@ export const structuredData = {
         "Search engine optimization",
       ],
       sameAs: [
-        "https://www.linkedin.com/in/adil-ali-81408044a/",
+        "https://www.linkedin.com/in/adilaliai/",
         "https://github.com/adilali-ai",
       ],
       hasCredential: certificates.map((certificate) => ({
