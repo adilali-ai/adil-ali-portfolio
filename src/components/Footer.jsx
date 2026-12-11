@@ -45,6 +45,9 @@ export default function Footer() {
             <Link href="/#faq" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               FAQ
             </Link>
+            <Link href="/blog/" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
+              Blog
+            </Link>
             <Link href="/#contact" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               Contact
             </Link>

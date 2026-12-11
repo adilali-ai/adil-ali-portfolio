@@ -6,7 +6,7 @@ export const siteName = "Adil Ali Portfolio";
 export const siteTitle = "Adil Ali | AI Websites, SaaS, AI Video & Automation";
 export const siteDescription =
   "Adil Ali is an AI creator and Next.js developer in Pakistan building AI websites, SaaS products, AI videos and business automation for clients worldwide.";
-export const siteUpdatedAt = "2026-12-09";
+export const siteUpdatedAt = "2026-12-11";
 
 export const keywords = [
   "Adil Ali",

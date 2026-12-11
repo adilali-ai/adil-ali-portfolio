@@ -62,3 +62,10 @@ Adil Ali has earned nine Google credentials on Coursera, each with a public veri
 - Next.js SaaS Development Services: https://adilali-studio.netlify.app/nextjs-saas-development/
 - AI Video Creation Services: https://adilali-studio.netlify.app/ai-video-creation-services/
 - AI Automation Services: https://adilali-studio.netlify.app/ai-automation-services/
+
+## Blog articles
+- Blog: https://adilali-studio.netlify.app/blog/
+- How Much Does a Restaurant Website Cost in 2026?: https://adilali-studio.netlify.app/blog/how-much-does-a-restaurant-website-cost/
+- How AI Video Helps Small Businesses Get More Customers: https://adilali-studio.netlify.app/blog/ai-video-for-business-benefits/
+- 5 Business Tasks You Can Automate with n8n and AI: https://adilali-studio.netlify.app/blog/n8n-automation-save-time/
+- Next.js vs WordPress: Which Is Better for Your Business Website?: https://adilali-studio.netlify.app/blog/nextjs-vs-wordpress-business-website/
