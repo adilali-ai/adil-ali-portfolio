@@ -6,7 +6,7 @@ const url = `${siteUrl}/free-ai-website-audit/`;
 export const metadata = {
   title: "Free AI Website Audit — Speed, SEO & AI Search Check",
   description:
-    "Get a free AI website audit from Adil Ali: speed, mobile experience, Google SEO, AI search readiness and conversion fixes that bring more customers. No obligation.",
+    "Get a free AI website audit from Adil Ali: speed, mobile experience, Google SEO, AI search readiness and conversion basics, with priority fixes. No obligation.",
   keywords: [
     "free website audit",
     "free SEO audit",

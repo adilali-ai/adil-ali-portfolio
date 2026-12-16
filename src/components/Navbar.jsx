@@ -12,7 +12,6 @@ const navLinks = [
   { label: "Work", href: "/#work" },
   { label: "Certificates", href: "/#certificates" },
   { label: "Process", href: "/#process" },
-  { label: "Testimonials", href: "/#testimonials" },
   { label: "Blog", href: "/blog/" },
   { label: "Contact", href: "/#contact" },
 ];
@@ -52,7 +51,7 @@ export default function Navbar() {
               Adil Ali
             </span>
             <span className="hidden text-[11px] font-medium tracking-wide text-muted sm:block">
-              Web · SaaS · AI · Automation
+              AI Video · Social · Web · Automation
             </span>
           </span>
         </Link>

@@ -5,25 +5,25 @@ const steps = [
     step: "01",
     title: "Discovery & Scope",
     description:
-      "We align on business goals, target users, technical constraints, and success metrics in a focused 30-minute brief.",
+      "We align on your business, audience, platforms and goals in a short brief.",
   },
   {
     step: "02",
-    title: "Architecture & Design",
+    title: "Content Plan & Script",
     description:
-      "Clear wireframes, system architecture, and milestone timelines before a single line of production code is written.",
+      "Topics, hooks and scripts planned in advance, so every video has a clear purpose before production.",
   },
   {
     step: "03",
-    title: "Build & Automation",
+    title: "Production",
     description:
-      "Iterative weekly builds with transparent progress updates, clean codebases, and thorough QA across devices.",
+      "AI scenes, voiceover, captions and editing — checked for pronunciation, caption sync and format before delivery.",
   },
   {
     step: "04",
-    title: "Launch & Scale",
+    title: "Publish & Report",
     description:
-      "Smooth deployment, documentation, team handoff, and optional ongoing optimization as your business grows.",
+      "Posting on agreed platforms and a simple report of what was published and how it performed.",
   },
 ];
 
@@ -40,8 +40,8 @@ export default function Process() {
               A Calm, Predictable Delivery Model
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted">
-              Designed for international founders and teams who value clarity, speed,
-              and zero guesswork.
+              A simple, honest workflow — clear scope, checked quality, and
+              reporting you can verify.
             </p>
           </div>
         </Reveal>

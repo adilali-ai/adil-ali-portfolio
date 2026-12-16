@@ -5,7 +5,7 @@ import Image from "next/image";
 import { projects } from "@/data/projects";
 import Reveal from "./Reveal";
 
-const categories = ["All", "Web Development", "SaaS", "AI Video", "Automation"];
+const categories = ["All", "AI Video", "Social Media", "Concept Demos"];
 
 /**
  * 3D tilt wrapper for project cards: rotateX/rotateY follow the cursor
@@ -73,11 +73,12 @@ export default function SelectedWork() {
                 Selected Work
               </p>
               <h2 className="mt-3 text-3xl font-semibold tracking-tight text-ink break-words sm:text-4xl">
-                Recent Client Engagements
+                Own Projects & Concept Demonstrations
               </h2>
               <p className="mt-3 text-base leading-relaxed text-muted">
-                A curated selection of web platforms, SaaS builds, AI video pipelines,
-                and automation systems delivered for international clients.
+                Adil Ali&apos;s own channels and projects, plus clearly labelled
+                concept demonstrations showing the format of each service. Concept
+                demonstrations are not client work.
               </p>
             </div>
 
@@ -107,16 +108,27 @@ export default function SelectedWork() {
 
         <div className="mt-12 grid gap-7 md:grid-cols-2 lg:grid-cols-3">
           {filtered.map((project, index) => {
-            // Projects under NDA link to #contact; live projects link out.
-            // Either way the card now has a real, visible link — previously
-            // project.link existed in the data but was never rendered.
+            // Own-project cards may link to a case study; concept
+            // demonstrations link to #contact. Every card renders a
+            // real, visible link.
             const isExternal = project.link?.startsWith("http");
             return (
               <Reveal key={project.id} delay={index * 60} className="h-full">
                 <TiltCard>
                 <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-surface transition-shadow duration-300 hover:shadow-[0_16px_40px_rgba(0,0,0,0.45)]">
-                  {/* Image Container with subtle zoom on hover */}
-                  <div className="relative aspect-[16/10] w-full overflow-hidden bg-surface-2">
+                  {/* Media: playable concept demo video, or project image */}
+                  <div className={`relative w-full overflow-hidden bg-surface-2 ${project.video ? "h-[440px] sm:h-[500px]" : "aspect-[16/10]"}`}>
+                    {project.video ? (
+                      <video
+                        src={project.video}
+                        poster={project.poster}
+                        controls
+                        playsInline
+                        preload="metadata"
+                        aria-label={`${project.title}. Concept demonstration — not a client project.`}
+                        className="h-full w-full object-contain bg-navy-deep"
+                      />
+                    ) : (
                     <Image
                       src={project.image}
                       alt={`${project.title} — ${project.category} portfolio project by Adil Ali`}
@@ -125,20 +137,22 @@ export default function SelectedWork() {
                       unoptimized
                       className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.07]"
                     />
+                    )}
                     <span
                       aria-hidden="true"
-                      className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/0 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                      className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/45 via-black/0 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"
                     />
-                    <span className="absolute top-3.5 left-3.5 rounded-md bg-black/70 px-2.5 py-1 text-[11px] font-semibold text-white shadow-sm backdrop-blur-sm">
-                      {project.category}
-                    </span>
+                    {!project.video && (
+                      <span className="pointer-events-none absolute top-3.5 left-3.5 rounded-md bg-black/70 px-2.5 py-1 text-[11px] font-semibold text-white shadow-sm backdrop-blur-sm">
+                        {project.category}
+                      </span>
+                    )}
                   </div>
 
                   {/* Card Body */}
                   <div className="flex flex-1 flex-col p-6">
                     <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-muted">
-                      <span className="min-w-0 break-words">{project.client}</span>
-                      <span className="shrink-0">{project.year}</span>
+                      <span className="min-w-0 break-words font-semibold text-gold">{project.kind}</span>
                     </div>
 
                     <h3 className="mt-2.5 text-lg font-semibold leading-snug text-ink">
@@ -149,9 +163,9 @@ export default function SelectedWork() {
                       {project.summary}
                     </p>
 
-                    {project.outcome && (
+                    {project.note && (
                       <div className="mt-4 rounded-lg border border-gold/30 bg-gold/10 px-3 py-2 text-xs font-medium text-ink">
-                        Outcome: <span className="font-semibold text-ink">{project.outcome}</span>
+                        {project.note}
                       </div>
                     )}
 
@@ -178,7 +192,7 @@ export default function SelectedWork() {
                       }
                       className="btn-anim mt-5 inline-flex min-h-11 items-center gap-1.5 rounded-lg border border-line bg-surface-2 px-4 py-2.5 text-sm font-semibold text-ink transition-colors duration-300 hover:border-gold hover:text-gold"
                     >
-                      {isExternal ? "View live project" : "Discuss a similar project"}
+                      {isExternal ? "View live project" : project.link?.startsWith("/case-studies") ? "Read case study" : "Discuss a similar project"}
                       <span aria-hidden="true">{isExternal ? "↗" : "→"}</span>
                     </a>
                   </div>

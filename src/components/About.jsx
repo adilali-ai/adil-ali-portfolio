@@ -3,15 +3,15 @@ import Reveal from "./Reveal";
 const pillars = [
   {
     label: "Global Collaboration",
-    detail: "Async-friendly communication aligned with US, UK, and UAE time zones.",
+    detail: "Async-friendly communication for remote projects across time zones.",
   },
   {
-    label: "Commercial Focus",
-    detail: "Every interface, video, and workflow is engineered around measurable ROI.",
+    label: "Practical Focus",
+    detail: "Content and workflows planned around clear business goals, with honest reporting.",
   },
   {
     label: "Single Point of Ownership",
-    detail: "Strategy, design, full-stack engineering, and automation under one roof.",
+    detail: "Script, production, posting and reporting handled by one person.",
   },
 ];
 
@@ -34,19 +34,20 @@ export default function About() {
             <div className="min-w-0 space-y-5 text-base leading-relaxed text-muted lg:col-span-7">
               <p>
                 Adil Ali is an AI creator and digital entrepreneur based in Mansehra,
-                Khyber Pakhtunkhwa, Pakistan. He combines Next.js development, SaaS
-                building, AI video production, and workflow automation to help founders,
-                educators, creators, and businesses launch practical digital products.
+                Khyber Pakhtunkhwa, Pakistan. He produces AI videos and short-form
+                content, manages social media, and builds websites and workflow
+                automation for founders, educators, creators, and businesses.
               </p>
               <p>
-                His genuine projects include AQUAINTEL AI, TaleemHub, Toonimals, and an
-                Advanced ChatGPT Workflow educational video series. His core tools include
-                Next.js, React, Google Flow, ElevenLabs, CapCut, ChatGPT, n8n, and Make.
+                His genuine projects include his own channels Toonimals, Ilm Nama and
+                Chacha Markhor, plus AQUAINTEL AI, TaleemHub, and an Advanced ChatGPT
+                Workflow educational video series. His core tools include Google Flow,
+                ElevenLabs, CapCut, Remotion, Next.js, ChatGPT, n8n, and Make.
               </p>
               <p>
-                Whether you need an AI-powered website, a SaaS product with dashboards and
-                Stripe billing, an AI video with professional voiceover, or automation for
-                repetitive business tasks, Adil works remotely with clients in Pakistan and
+                Whether you need promotional AI videos, a monthly Shorts and Reels
+                plan, social media management, a portfolio website, or automation for
+                repetitive tasks, Adil is available for remote projects in Pakistan and
                 worldwide.
               </p>
 

@@ -3,10 +3,10 @@ import { certificates } from "@/data/certificates";
 
 export const siteUrl = "https://adilali-studio.netlify.app";
 export const siteName = "Adil Ali Portfolio";
-export const siteTitle = "Adil Ali | AI Websites, SaaS, AI Video & Automation";
+export const siteTitle = "Adil Ali | AI Video, Shorts, Social Media & Websites";
 export const siteDescription =
-  "Adil Ali is an AI creator and Next.js developer in Pakistan building AI websites, SaaS products, AI videos and business automation for clients worldwide.";
-export const siteUpdatedAt = "2026-12-11";
+  "Adil Ali is an AI creator in Pakistan producing AI videos, YouTube Shorts and Reels, and social media content, plus websites and automation — available for remote projects worldwide.";
+export const siteUpdatedAt = "2026-12-16";
 
 export const keywords = [
   "Adil Ali",
@@ -16,12 +16,11 @@ export const keywords = [
   "AI website developer Pakistan",
   "Next.js developer Pakistan",
   "hire Next.js developer",
-  "SaaS developer Pakistan",
-  "SaaS builder",
+  "AI automation solutions",
   "AI automation specialist Pakistan",
   "business automation services",
   "AI workflow automation",
-  "n8n automation expert",
+  "n8n automation services",
   "Make automation specialist",
   "AI video creator Pakistan",
   "Google Flow AI video creator",
@@ -33,6 +32,10 @@ export const keywords = [
   "AQUAINTEL AI",
   "TaleemHub",
   "Toonimals",
+  "Ilm Nama",
+  "YouTube Shorts production",
+  "Instagram Reels production",
+  "social media management Pakistan",
 ];
 
 const personId = `${siteUrl}/#adil-ali`;
@@ -42,24 +45,29 @@ const serviceId = `${siteUrl}/#professional-services`;
 
 const services = [
   {
-    name: "AI Website Development with Next.js",
+    name: "AI Video Production and Promotional Videos",
     description:
-      "Responsive, search-friendly AI-powered websites and landing pages built with Next.js and React.",
+      "AI promotional, educational and explainer videos with script, moving AI scenes, English/Urdu voiceover and captions.",
   },
   {
-    name: "SaaS Development",
+    name: "YouTube Shorts and Reels Production",
     description:
-      "SaaS products, dashboards, APIs, authentication, subscriptions, and Stripe billing.",
+      "Monthly short-form video production for YouTube Shorts, Instagram/Facebook Reels and TikTok.",
   },
   {
-    name: "AI Video Creation and Voiceover",
+    name: "Social Media Management",
     description:
-      "AI promotional and educational videos created with Google Flow, ElevenLabs voiceovers, and CapCut editing.",
+      "Content planning, posting, captions and monthly reporting for business social media accounts.",
+  },
+  {
+    name: "Portfolio and Business Websites",
+    description:
+      "Responsive, search-friendly websites and landing pages built with Next.js and React.",
   },
   {
     name: "AI Workflow and Business Automation",
     description:
-      "Automation systems for leads, content, CRM updates, notifications, and repetitive operations using n8n, Make, and AI agents.",
+      "Automation systems for leads, content, CRM updates, notifications, and repetitive operations using n8n, Make, and ChatGPT workflows.",
   },
 ];
 
@@ -91,7 +99,7 @@ export const structuredData = {
         width: 1200,
         height: 630,
         caption:
-          "Adil Ali, AI Creator and Digital Entrepreneur — AI Video, Automation, SaaS and Web Development",
+          "Adil Ali, AI Creator and Digital Entrepreneur — AI Video, Shorts, Social Media, Websites and Automation",
       },
       dateModified: siteUpdatedAt,
       inLanguage: "en",
@@ -109,12 +117,11 @@ export const structuredData = {
         "AI Creator",
         "Digital Entrepreneur",
         "Next.js Developer",
-        "SaaS Builder",
         "AI Video Creator",
         "Automation Specialist",
       ],
       description:
-        "Adil Ali is an AI creator and digital entrepreneur based in Mansehra, Pakistan. He builds AI-powered websites, SaaS products, AI videos, and business automation systems.",
+        "Adil Ali is an AI creator and digital entrepreneur based in Mansehra, Pakistan. He produces AI videos, YouTube Shorts and Reels, manages social media content, and builds websites and business automation.",
       address: {
         "@type": "PostalAddress",
         addressLocality: "Mansehra",
@@ -131,8 +138,7 @@ export const structuredData = {
         "AI website development",
         "Next.js",
         "React",
-        "SaaS development",
-        "Stripe billing",
+        "AI automation solutions",
         "AI video generation",
         "Google Flow",
         "ElevenLabs AI voice generation",
@@ -180,6 +186,20 @@ export const structuredData = {
         },
         {
           "@type": "CreativeWork",
+          name: "Ilm Nama",
+          description:
+            "An Urdu educational YouTube channel with Shorts and long-form video by Adil Ali.",
+          creator: { "@id": personId },
+        },
+        {
+          "@type": "CreativeWork",
+          name: "Chacha Markhor",
+          description:
+            "A talking-animal TikTok series created by Adil Ali.",
+          creator: { "@id": personId },
+        },
+        {
+          "@type": "CreativeWork",
           name: "Advanced ChatGPT Workflow",
           description:
             "An educational video series about advanced ChatGPT workflows by Adil Ali.",
@@ -190,10 +210,10 @@ export const structuredData = {
     {
       "@type": "ProfessionalService",
       "@id": serviceId,
-      name: "Adil Ali — AI Websites, SaaS, AI Video and Automation",
+      name: "Adil Ali — AI Video, Shorts, Social Media, Websites and Automation",
       url: `${siteUrl}/#services`,
       description:
-        "Remote AI website development, SaaS building, AI video creation, and business automation services by Adil Ali.",
+        "Remote AI video production, Shorts and Reels production, social media management, website development, and business automation services by Adil Ali.",
       provider: { "@id": personId },
       founder: { "@id": personId },
       email: "mailto:adilpst2020@gmail.com",
@@ -208,7 +228,8 @@ export const structuredData = {
         { "@type": "Country", name: "Pakistan" },
         { "@type": "Country", name: "United States" },
         { "@type": "Country", name: "United Kingdom" },
-        { "@type": "Country", name: "United Arab Emirates" },
+        { "@type": "Country", name: "Canada" },
+        { "@type": "Country", name: "Australia" },
         { "@type": "Place", name: "Worldwide" },
       ],
       serviceType: services.map((service) => service.name),

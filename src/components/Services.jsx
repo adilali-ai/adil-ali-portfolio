@@ -4,50 +4,14 @@ import Reveal from "./Reveal";
 const services = [
   {
     number: "01",
-    href: "/ai-website-development-pakistan/",
-    title: "AI Website Development with Next.js",
-    description:
-      "Fast, responsive, search-friendly AI websites and landing pages engineered with Next.js, React, technical SEO, GEO, AEO, and structured data.",
-    deliverables: [
-      "Custom Next.js & React websites",
-      "SEO, GEO, AEO & Core Web Vitals",
-      "Responsive UI & conversion-focused design",
-    ],
-    icon: (
-      <svg className="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
-        <rect x="3" y="4" width="18" height="16" rx="2.5" />
-        <path d="M3 9h18M8 14h4" strokeLinecap="round" />
-      </svg>
-    ),
-  },
-  {
-    number: "02",
-    href: "/nextjs-saas-development/",
-    title: "SaaS Development & Stripe Billing",
-    description:
-      "Full-stack SaaS products and web applications, from MVP architecture and authentication to Stripe subscriptions, APIs, and client dashboards.",
-    deliverables: [
-      "Multi-tenant SaaS architecture",
-      "Stripe subscriptions & webhooks",
-      "Role-based dashboards & APIs",
-    ],
-    icon: (
-      <svg className="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
-        <path d="M4 7l8-4 8 4-8 4-8-4z" strokeLinejoin="round" />
-        <path d="M4 12l8 4 8-4M4 17l8 4 8-4" strokeLinecap="round" strokeLinejoin="round" />
-      </svg>
-    ),
-  },
-  {
-    number: "03",
     href: "/ai-video-creation-services/",
-    title: "AI Video Creation & Voiceovers",
+    title: "AI Video Production & Promotional Videos",
     description:
-      "AI promotional, educational, and social videos created with Google Flow, ElevenLabs voiceovers, prompt engineering, and CapCut editing.",
+      "AI promotional, educational and explainer videos with script, moving AI scenes, voiceover and captions — in English or Urdu.",
     deliverables: [
-      "Google Flow AI video generation",
-      "ElevenLabs AI voiceovers",
-      "CapCut editing & social video formats",
+      "Promotional and product videos",
+      "Educational and explainer videos",
+      "English & Urdu AI voiceovers",
     ],
     icon: (
       <svg className="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
@@ -57,11 +21,47 @@ const services = [
     ),
   },
   {
+    number: "02",
+    href: "/ai-video-creation-services/",
+    title: "YouTube Shorts, Reels & Social Media Management",
+    description:
+      "Monthly short-form content for YouTube Shorts, Instagram/Facebook Reels and TikTok, with posting, captions and a simple monthly report.",
+    deliverables: [
+      "Shorts & Reels production",
+      "Posting on up to 2 platforms",
+      "Captions, hashtags & monthly report",
+    ],
+    icon: (
+      <svg className="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
+        <rect x="7" y="3" width="10" height="18" rx="2.5" />
+        <path d="M11 17.5h2" strokeLinecap="round" />
+      </svg>
+    ),
+  },
+  {
+    number: "03",
+    href: "/ai-website-development-pakistan/",
+    title: "Portfolio & Business Websites",
+    description:
+      "Fast, responsive, search-friendly websites and landing pages with Next.js, technical SEO, GEO/AEO structure and structured data.",
+    deliverables: [
+      "Custom Next.js & React websites",
+      "SEO, GEO, AEO & Core Web Vitals",
+      "Responsive, conversion-focused design",
+    ],
+    icon: (
+      <svg className="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
+        <rect x="3" y="4" width="18" height="16" rx="2.5" />
+        <path d="M3 9h18M8 14h4" strokeLinecap="round" />
+      </svg>
+    ),
+  },
+  {
     number: "04",
     href: "/ai-automation-services/",
     title: "AI Workflow & Business Automation",
     description:
-      "Practical automation systems connecting ChatGPT, CRM, email, spreadsheets, billing, and AI agents to reduce repetitive manual work.",
+      "Practical automation systems connecting ChatGPT, CRM, email, spreadsheets and notifications to reduce repetitive manual work.",
     deliverables: [
       "n8n & Make workflow automation",
       "AI lead handling & routing",
@@ -78,6 +78,49 @@ const services = [
   },
 ];
 
+/**
+ * Starting packages provisionally approved by Adil Ali on
+ * 16 December 2026. Final quotation is always confirmed with
+ * the client before work starts.
+ */
+const packages = [
+  {
+    name: "International — Pilot",
+    price: "Starting from $149",
+    detail: "3 Shorts/Reels to test the format before a monthly plan.",
+  },
+  {
+    name: "International — Starter",
+    price: "Starting from $299/month",
+    detail: "8 Shorts/Reels per month with script, voice and captions.",
+  },
+  {
+    name: "International — Growth",
+    price: "Starting from $449/month",
+    detail: "12 Shorts/Reels per month plus posting on 2 platforms.",
+  },
+  {
+    name: "International — Pro",
+    price: "Starting from $699/month",
+    detail: "20 Shorts/Reels per month plus social media management.",
+  },
+  {
+    name: "Pakistan — Pilot",
+    price: "Starting from PKR 12,000",
+    detail: "4 Reels to test the format before a monthly plan.",
+  },
+  {
+    name: "Pakistan — Starter",
+    price: "Starting from PKR 25,000/month",
+    detail: "8 Reels + 8 posts per month for Facebook, Instagram and TikTok.",
+  },
+  {
+    name: "Pakistan — Growth",
+    price: "Starting from PKR 40,000/month",
+    detail: "12 Reels + 12 posts per month plus posting and reporting.",
+  },
+];
+
 export default function Services() {
   return (
     <section id="services" className="scroll-mt-20 bg-bg-soft py-20 sm:py-24">
@@ -88,11 +131,12 @@ export default function Services() {
               Services
             </p>
             <h2 className="mt-3 text-3xl font-semibold tracking-tight text-ink break-words sm:text-4xl">
-              AI Website, SaaS, Video & Automation Services
+              AI Video, Shorts, Social Media, Websites &amp; Automation
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted">
-              Hire Adil Ali for Next.js websites, SaaS development, AI video creation,
-              ChatGPT workflows, and business automation — remotely from Pakistan.
+              Adil Ali is available for remote projects from Pakistan —
+              AI video production and short-form content first, with websites
+              and automation where they support the same goal.
             </p>
           </div>
         </Reveal>
@@ -138,6 +182,56 @@ export default function Services() {
             </Reveal>
           ))}
         </div>
+
+        <Reveal>
+          <div className="mt-14">
+            <h3 className="text-2xl font-semibold tracking-tight text-ink">
+              Starting Packages
+            </h3>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
+              Starting prices for short-form video and social media packages.
+              The final quotation depends on scope and is confirmed before any
+              work starts — no hidden charges.
+            </p>
+            <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {packages.map((item) => (
+                <article
+                  key={item.name}
+                  className="h-full rounded-2xl border border-line bg-surface p-6 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-gold"
+                >
+                  <p className="text-xs font-semibold uppercase tracking-widest text-gold">
+                    {item.name}
+                  </p>
+                  <p className="mt-2 text-lg font-semibold text-ink">
+                    {item.price}
+                  </p>
+                  <p className="mt-1.5 text-sm leading-relaxed text-muted">
+                    {item.detail}
+                  </p>
+                </article>
+              ))}
+              <article className="flex h-full flex-col justify-between rounded-2xl border border-gold bg-surface p-6">
+                <div>
+                  <p className="text-xs font-semibold uppercase tracking-widest text-gold">
+                    Custom Project
+                  </p>
+                  <p className="mt-2 text-lg font-semibold text-ink">
+                    Websites &amp; automation quoted per project
+                  </p>
+                  <p className="mt-1.5 text-sm leading-relaxed text-muted">
+                    Share your goal and timeline for a clear, fixed quotation.
+                  </p>
+                </div>
+                <Link
+                  href="/#contact"
+                  className="mt-5 inline-block text-sm font-semibold text-gold transition-colors duration-300 hover:text-gold-soft"
+                >
+                  Ask for a quotation →
+                </Link>
+              </article>
+            </div>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

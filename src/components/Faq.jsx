@@ -11,7 +11,7 @@ export default function Faq() {
               Frequently Asked Questions
             </p>
             <h2 className="mt-3 text-3xl font-semibold tracking-tight text-ink break-words sm:text-4xl">
-              About Adil Ali, AI Websites, SaaS, Video &amp; Automation
+              About Adil Ali, AI Video, Social Media, Websites &amp; Automation
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted">
               Direct answers about Adil Ali&apos;s services, projects, location, and

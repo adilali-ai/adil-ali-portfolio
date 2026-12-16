@@ -8,7 +8,6 @@ import SelectedWork from "@/components/SelectedWork";
 import CaseStudies from "@/components/CaseStudies";
 import Certificates from "@/components/Certificates";
 import Process from "@/components/Process";
-import Testimonials from "@/components/Testimonials";
 import Blog from "@/components/Blog";
 import Faq from "@/components/Faq";
 import AuditCta from "@/components/AuditCta";
@@ -29,7 +28,6 @@ export default function Home() {
         <CaseStudies />
         <Certificates />
         <Process />
-        <Testimonials />
         <Blog />
         <Faq />
         <AuditCta />

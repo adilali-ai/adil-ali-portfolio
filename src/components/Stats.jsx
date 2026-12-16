@@ -1,101 +1,56 @@
-"use client";
-
-import { useEffect, useRef, useState } from "react";
 import Reveal from "./Reveal";
 
+/**
+ * Verified, dated metrics only — rendered statically so the real
+ * numbers are in the HTML before any JavaScript or scrolling.
+ * Update the values and the "recorded" note together.
+ */
 const stats = [
-  { value: 45, suffix: "+", label: "Projects Delivered" },
-  { value: 14, suffix: "+", label: "Countries Served" },
-  { value: 99, suffix: "%", label: "Client Satisfaction" },
-  { value: 600, suffix: "+", label: "Hours Automated Monthly" },
+  {
+    value: "17,897",
+    label: "Views on one Facebook Reel (winter daylight explainer)",
+  },
+  {
+    value: "99.2%",
+    label: "Of those Reel views came from non-followers",
+  },
+  {
+    value: "5",
+    label: "Platforms operated: YouTube, Facebook, Instagram, TikTok, LinkedIn",
+  },
+  {
+    value: "9",
+    label: "Google certificates with public verification links",
+  },
 ];
 
-function CountUpNumber({ target, suffix, started }) {
-  const [count, setCount] = useState(0);
-
-  useEffect(() => {
-    if (!started) return;
-
-    const prefersReduced =
-      typeof window !== "undefined" &&
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-    if (prefersReduced) {
-      const frameId = requestAnimationFrame(() => setCount(target));
-      return () => cancelAnimationFrame(frameId);
-    }
-
-    const duration = 1200;
-    const startTime = performance.now();
-    let frameId;
-
-    const tick = (now) => {
-      const elapsed = now - startTime;
-      const progress = Math.min(elapsed / duration, 1);
-      // Smooth ease-out cubic
-      const eased = 1 - Math.pow(1 - progress, 3);
-      setCount(Math.round(eased * target));
-      if (progress < 1) {
-        frameId = requestAnimationFrame(tick);
-      }
-    };
-
-    frameId = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(frameId);
-  }, [started, target]);
-
-  return (
-    <span className="tabular-nums">
-      {count}
-      {suffix}
-    </span>
-  );
-}
-
 export default function Stats() {
-  const sectionRef = useRef(null);
-  const [started, setStarted] = useState(false);
-
-  useEffect(() => {
-    const el = sectionRef.current;
-    if (!el) return;
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setStarted(true);
-          observer.unobserve(el);
-        }
-      },
-      { threshold: 0.25 }
-    );
-
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, []);
-
   return (
     <section
-      ref={sectionRef}
-      aria-label="Key Metrics"
+      aria-label="Verified metrics"
       className="scroll-mt-20 border-y border-line bg-navy-deep py-14 text-white"
     >
       <Reveal>
-      <div className="mx-auto grid max-w-6xl grid-cols-2 gap-8 px-4 sm:px-6 lg:grid-cols-4">
-        {stats.map((stat) => (
-          <div key={stat.label} className="text-center sm:text-left">
-            <div className="text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-              <CountUpNumber
-                target={stat.value}
-                suffix={stat.suffix}
-                started={started}
-              />
-            </div>
-            <div className="mt-1.5 h-[2px] w-8 bg-gold mx-auto sm:mx-0" />
-            <p className="mt-2.5 text-sm font-normal text-white/75">{stat.label}</p>
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
+          <div className="grid grid-cols-2 gap-8 lg:grid-cols-4">
+            {stats.map((stat) => (
+              <div key={stat.label} className="text-center sm:text-left">
+                <div className="text-3xl font-semibold tracking-tight text-white tabular-nums sm:text-4xl">
+                  {stat.value}
+                </div>
+                <div className="mx-auto mt-1.5 h-[2px] w-8 bg-gold sm:mx-0" />
+                <p className="mt-2.5 text-sm font-normal text-white/75">
+                  {stat.label}
+                </p>
+              </div>
+            ))}
           </div>
-        ))}
-      </div>
+          <p className="mt-8 text-xs text-white/55">
+            Reel analytics recorded on 15 December 2026 from Adil Ali&apos;s own
+            Facebook account. These are his own channel results, shown as
+            portfolio evidence — not client results.
+          </p>
+        </div>
       </Reveal>
     </section>
   );

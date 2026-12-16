@@ -67,7 +67,7 @@ body {
   overflow-x: clip;
 }
 
-/* Subtle, calm Apple/Stripe-inspired motion */
+/* Subtle, calm Apple-inspired motion */
 @keyframes heroFadeIn {
   from {
     opacity: 0;

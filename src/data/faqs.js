@@ -2,41 +2,41 @@ export const faqs = [
   {
     question: "Who is Adil Ali?",
     answer:
-      "Adil Ali is an AI creator and digital entrepreneur based in Mansehra, Pakistan. He builds AI-powered websites, SaaS products, AI videos, and business automation systems for clients in Pakistan and worldwide.",
+      "Adil Ali is an AI creator and digital entrepreneur based in Mansehra, Pakistan. He produces AI videos, YouTube Shorts and Reels, manages social media content, and builds websites and business automation. He is available for remote projects in Pakistan and worldwide.",
   },
   {
     question: "What services does Adil Ali offer?",
     answer:
-      "Adil Ali offers AI website development with Next.js, SaaS development, AI video creation, AI voiceovers, ChatGPT workflows, prompt engineering, and workflow automation with tools such as n8n and Make.",
+      "Primary services: AI video production, YouTube Shorts and Reels production, social media management, and promotional videos. Secondary services: AI business automation and portfolio/business websites with Next.js.",
   },
   {
-    question: "Can I hire Adil Ali for a Next.js website or SaaS product?",
+    question: "What are Adil Ali's starting prices?",
     answer:
-      "Yes. Adil Ali builds responsive Next.js websites and SaaS products with modern interfaces, dashboards, APIs, authentication, and Stripe billing where a project requires them.",
+      "International starting packages: a 3-Shorts pilot from $149, 8 Shorts/Reels per month from $299, 12 plus posting from $449/month, and 20 plus management from $699/month. Pakistan starting packages: a 4-Reels pilot from PKR 12,000, starter from PKR 25,000/month, and growth from PKR 40,000/month. The final quotation is confirmed before work starts.",
   },
   {
     question: "Does Adil Ali create AI videos and voiceovers?",
     answer:
-      "Yes. Adil Ali creates AI videos with Google Flow, voiceovers with ElevenLabs, and edits social and promotional videos with CapCut for creators, educators, and businesses.",
+      "Yes. Adil Ali creates AI videos with Google Flow and moving AI clips, voiceovers in English and Urdu, and edits social and promotional videos with captions for creators, educators, and businesses.",
   },
   {
-    question: "What business automation services are available?",
+    question: "Can Adil Ali manage social media for a business?",
     answer:
-      "Adil Ali designs AI and workflow automation for repetitive business tasks, including lead handling, content workflows, CRM updates, notifications, and connections between tools such as n8n, Make, email, and spreadsheets.",
+      "Yes. Monthly packages can include Shorts/Reels production, posting on up to two platforms such as YouTube, Instagram, Facebook or TikTok, captions and hashtags, and a simple monthly report.",
   },
   {
     question: "Which projects has Adil Ali created?",
     answer:
-      "Adil Ali's projects include AQUAINTEL AI, TaleemHub, Toonimals, an Advanced ChatGPT Workflow educational video series, and this personal portfolio website.",
+      "His genuine projects include his own channels Toonimals, Ilm Nama and Chacha Markhor, plus AQUAINTEL AI, TaleemHub, an Advanced ChatGPT Workflow educational video series, and this portfolio website. Concept demonstrations on this site are labelled as demonstrations, not client work.",
   },
   {
     question: "Where is Adil Ali based, and does he work remotely?",
     answer:
-      "Adil Ali is based in Mansehra, Khyber Pakhtunkhwa, Pakistan, and works remotely with clients in Pakistan, the USA, the UK, the UAE, Europe, and other international markets.",
+      "Adil Ali is based in Mansehra, Khyber Pakhtunkhwa, Pakistan, and is available for remote projects in Pakistan, the USA, the UK, Canada, Australia, and other international markets.",
   },
   {
     question: "How can I contact Adil Ali about a project?",
     answer:
-      "You can contact Adil Ali by email at adilpst2020@gmail.com or on WhatsApp at +92 347 5141026 with a short description of your website, SaaS, AI video, or automation project.",
+      "You can contact Adil Ali by email at adilpst2020@gmail.com or on WhatsApp at +92 347 5141026 with a short description of your video, social media, website, or automation project.",
   },
 ];

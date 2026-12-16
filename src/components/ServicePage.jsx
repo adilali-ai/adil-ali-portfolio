@@ -20,7 +20,7 @@ export default function ServicePage({ service }) {
         url: pageUrl,
         serviceType: service.name,
         provider: { "@id": `${siteUrl}/#adil-ali` },
-        areaServed: ["Pakistan", "United States", "United Kingdom", "United Arab Emirates", "Worldwide"],
+        areaServed: ["Pakistan", "United States", "United Kingdom", "Canada", "Australia", "Worldwide"],
         audience: { "@type": "Audience", audienceType: "Founders and businesses" },
       },
       {
@@ -178,7 +178,7 @@ export default function ServicePage({ service }) {
                 <Link href="/#contact" className="font-semibold text-gold">
                   contact form
                 </Link>
-                . Adil Ali works remotely from Mansehra, Pakistan, with clients worldwide.
+                . Adil Ali works remotely from Mansehra, Pakistan, and is available for projects worldwide.
               </p>
             </Reveal>
           </div>

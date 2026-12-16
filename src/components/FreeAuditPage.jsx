@@ -30,7 +30,7 @@ const checks = [
   },
   {
     title: "Automation Opportunities",
-    text: "Where AI chat, n8n workflows or automated follow-up could save you hours every week.",
+    text: "Where AI chat, n8n workflows or automated follow-up could reduce manual work.",
   },
 ];
 
@@ -66,7 +66,7 @@ const structuredData = {
       name: "Free AI Website Audit",
       serviceType: "Website audit",
       provider: { "@id": `${siteUrl}/#adil-ali` },
-      areaServed: ["Pakistan", "United States", "United Kingdom", "United Arab Emirates", "Worldwide"],
+      areaServed: ["Pakistan", "United States", "United Kingdom", "Canada", "Australia", "Worldwide"],
       url: pageUrl,
       offers: { "@type": "Offer", price: "0", priceCurrency: "USD", availability: "https://schema.org/InStock" },
     },

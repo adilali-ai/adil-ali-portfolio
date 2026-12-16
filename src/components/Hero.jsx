@@ -3,11 +3,11 @@
 import { useEffect, useState } from "react";
 
 const ROLES = [
+  "AI Video Creator",
+  "Shorts & Reels Producer",
+  "Social Media Manager",
   "AI Creator",
   "Next.js Developer",
-  "SaaS Builder",
-  "AI Video Creator",
-  "Automation Specialist",
 ];
 
 /**
@@ -90,7 +90,7 @@ export default function Hero() {
             </span>
 
             <h1 className="mt-6 text-[1.9rem] font-semibold leading-[1.15] tracking-tight text-ink break-words sm:text-5xl sm:leading-[1.12] lg:text-[54px]">
-              Adil Ali Builds AI Websites, SaaS, AI Video &amp; Automation.
+              Adil Ali Creates AI Videos, Shorts &amp; Social Content.
             </h1>
 
             {/* Gold line grows under heading */}
@@ -102,15 +102,16 @@ export default function Hero() {
             <p className="mt-5 min-h-7 text-lg font-semibold text-gold sm:text-xl" aria-live="polite">
               {text}
               <span className="typewriter-caret" aria-hidden="true">|</span>
-              <span className="sr-only">AI Creator, Next.js Developer, SaaS Builder, AI Video Creator, Automation Specialist</span>
+              <span className="sr-only">AI Video Creator, Shorts and Reels Producer, Social Media Manager, AI Creator, Next.js Developer</span>
             </p>
           </div>
 
           <p className="animate-hero-fade-delay mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
             <strong className="font-semibold text-ink">Adil Ali</strong> is an AI
-            creator and Next.js developer based in Mansehra, Pakistan. He builds
-            AI-powered websites, SaaS products, AI videos, and business automation
-            for clients in Pakistan, the USA, the UK, the UAE, Europe, and worldwide.
+            creator and digital entrepreneur based in Mansehra, Pakistan. He
+            produces AI videos, YouTube Shorts and Reels, manages social media
+            content, and builds websites and automation — available for remote
+            projects in Pakistan, the USA, the UK, Canada, Australia and worldwide.
           </p>
 
           <div className="animate-hero-fade-delay-2 mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
@@ -151,16 +152,16 @@ export default function Hero() {
             <div className="mt-5 space-y-4">
               {[
                 {
-                  title: "AI Websites & SaaS Development",
-                  desc: "Next.js websites, SaaS dashboards, Stripe billing, and scalable APIs.",
+                  title: "AI Video & Promotional Videos",
+                  desc: "Google Flow moving scenes, voiceovers in English and Urdu, captions and editing.",
                 },
                 {
-                  title: "AI Video & Voiceover Creation",
-                  desc: "Google Flow videos, ElevenLabs voiceovers, and CapCut editing.",
+                  title: "Shorts, Reels & Social Media",
+                  desc: "Monthly short-form content and posting for YouTube, Instagram, Facebook and TikTok.",
                 },
                 {
-                  title: "AI Workflow Automation",
-                  desc: "n8n, Make, ChatGPT workflows, and AI agents for repetitive operations.",
+                  title: "Websites & AI Automation",
+                  desc: "Next.js portfolio/business websites and n8n, Make and ChatGPT workflow automation.",
                 },
               ].map((item) => (
                 <div

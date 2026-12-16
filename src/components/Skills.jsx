@@ -1,91 +1,48 @@
-"use client";
-
-import { useEffect, useRef, useState } from "react";
 import Reveal from "./Reveal";
 
-const skills = [
-  { name: "Next.js & React", level: 95, detail: "App Router, SSR, dashboards" },
-  { name: "Tailwind CSS & UI Systems", level: 92, detail: "Design systems, responsive layouts" },
-  { name: "SaaS & Stripe Billing", level: 90, detail: "Multi-tenant apps, subscriptions" },
-  { name: "AI Video & Voice Synthesis", level: 88, detail: "Google Flow, ElevenLabs & CapCut" },
-  { name: "Workflow Automation (n8n / Make)", level: 90, detail: "ChatGPT workflows, CRM & AI agents" },
-  { name: "SEO, GEO, AEO & Performance", level: 93, detail: "Technical SEO, structured data & Core Web Vitals" },
-];
-
 /**
- * One animated skill bar: fills 0% -> target width (~1.2s ease-out)
- * and counts 0 -> target % when scrolled into view (IntersectionObserver,
- * once). With prefers-reduced-motion it jumps straight to the target.
- * Accessible: role="progressbar" with aria-valuenow/min/max.
+ * Capability cards with the tools actually used in Adil Ali's own
+ * projects. No percentage levels: skill percentages are unverifiable
+ * and previously rendered as 0% before scrolling.
  */
-function SkillBar({ name, level, detail }) {
-  const ref = useRef(null);
-  const [started, setStarted] = useState(false);
-  const [count, setCount] = useState(0);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setStarted(true);
-          observer.unobserve(el);
-        }
-      },
-      { threshold: 0.4 }
-    );
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, []);
-
-  useEffect(() => {
-    if (!started) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      // setState in a callback, not synchronously in the effect body
-      // (react-hooks/set-state-in-effect).
-      const frameId = requestAnimationFrame(() => setCount(level));
-      return () => cancelAnimationFrame(frameId);
-    }
-    const duration = 1200;
-    const startTime = performance.now();
-    let frameId;
-    const tick = (now) => {
-      const progress = Math.min((now - startTime) / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      setCount(Math.round(eased * level));
-      if (progress < 1) frameId = requestAnimationFrame(tick);
-    };
-    frameId = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(frameId);
-  }, [started, level]);
-
-  return (
-    <div ref={ref}>
-      <div className="flex items-baseline justify-between gap-3">
-        <h3 className="text-sm font-semibold text-ink">{name}</h3>
-        <span className="shrink-0 text-sm font-semibold tabular-nums text-gold">
-          {count}%
-        </span>
-      </div>
-      <p className="mt-0.5 text-xs text-muted">{detail}</p>
-      <div
-        className="mt-2.5 h-2 overflow-hidden rounded-full bg-surface-2"
-        role="progressbar"
-        aria-label={name}
-        aria-valuenow={started ? level : 0}
-        aria-valuemin={0}
-        aria-valuemax={100}
-      >
-        <div
-          className="skill-bar-fill h-full rounded-full bg-gold"
-          style={{ width: started ? `${level}%` : "0%" }}
-        />
-      </div>
-      <span className="sr-only">{`${name}: ${level}%`}</span>
-    </div>
-  );
-}
+const capabilities = [
+  {
+    name: "AI Video Production",
+    detail:
+      "Promotional, educational and storytelling videos with Google Flow and moving AI clips, directed scene by scene.",
+    tools: ["Google Flow", "Prompt Engineering", "CapCut"],
+  },
+  {
+    name: "YouTube Shorts & Reels",
+    detail:
+      "Vertical short-form production with strong opening hooks, synced captions and platform-ready formats.",
+    tools: ["Remotion", "FFmpeg", "Whisper captions"],
+  },
+  {
+    name: "Social Media Management",
+    detail:
+      "Content planning, posting and comment handling across his own YouTube, Facebook, Instagram, TikTok and LinkedIn accounts.",
+    tools: ["Content calendars", "Captions & hashtags", "Analytics review"],
+  },
+  {
+    name: "Voiceover & Urdu/English Content",
+    detail:
+      "AI voiceovers in English and Urdu, with pronunciation checked against the script before publishing.",
+    tools: ["ElevenLabs", "Kokoro voices", "Urdu subtitles"],
+  },
+  {
+    name: "Portfolio & Business Websites",
+    detail:
+      "Fast Next.js websites with technical SEO, structured data and search/AI-search readiness — this site is the working example.",
+    tools: ["Next.js", "React", "Tailwind CSS", "SEO / GEO / AEO"],
+  },
+  {
+    name: "AI Workflow Automation",
+    detail:
+      "ChatGPT workflows and n8n/Make automations for repetitive content, lead-handling and notification tasks.",
+    tools: ["n8n", "Make", "ChatGPT workflows"],
+  },
+];
 
 export default function Skills() {
   return (
@@ -94,22 +51,40 @@ export default function Skills() {
         <Reveal>
           <div className="max-w-2xl">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">
-              Skills
+              Capabilities
             </p>
             <h2 className="mt-3 text-3xl font-semibold tracking-tight text-ink break-words sm:text-4xl">
-              Next.js, AI Video, Automation, SEO, GEO &amp; AEO Skills
+              AI Video, Shorts, Social Media &amp; Web Skills
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted">
-              Adil Ali&apos;s core stack for AI websites, SaaS products, Google Flow
-              videos, ElevenLabs voiceovers, ChatGPT workflows, and search visibility.
+              What Adil Ali actually uses every week on his own channels and
+              projects — AI video production, short-form content, social media
+              operations, websites and automation.
             </p>
           </div>
         </Reveal>
 
-        <div className="mt-12 grid gap-x-10 gap-y-8 md:grid-cols-2">
-          {skills.map((skill, index) => (
-            <Reveal key={skill.name} delay={(index % 2) * 80}>
-              <SkillBar {...skill} />
+        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {capabilities.map((capability, index) => (
+            <Reveal key={capability.name} delay={(index % 3) * 70}>
+              <article className="h-full rounded-2xl border border-line bg-surface p-6 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-gold">
+                <h3 className="text-base font-semibold text-ink">
+                  {capability.name}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted">
+                  {capability.detail}
+                </p>
+                <div className="mt-4 flex flex-wrap gap-1.5 border-t border-line pt-4">
+                  {capability.tools.map((tool) => (
+                    <span
+                      key={tool}
+                      className="rounded-md bg-surface-2 px-2.5 py-1 text-[11px] font-medium text-ink/80"
+                    >
+                      {tool}
+                    </span>
+                  ))}
+                </div>
+              </article>
             </Reveal>
           ))}
         </div>

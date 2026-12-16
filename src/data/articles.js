@@ -227,7 +227,7 @@ export const articles = [
       {
         heading: "My recommendation",
         paragraphs: [
-          "For a business that wants a fast, secure website that can grow into a product, I build with Next.js — it is what this portfolio and my client work run on. For a simple blog you update yourself, WordPress remains a fair choice. The honest answer depends on your goals, and a short conversation usually makes it obvious.",
+          "For a business that wants a fast, secure website that can grow into a product, I build with Next.js — it is what this portfolio runs on. For a simple blog you update yourself, WordPress remains a fair choice. The honest answer depends on your goals, and a short conversation usually makes it obvious.",
         ],
       },
     ],
@@ -244,7 +244,74 @@ export const articles = [
       },
     ],
     serviceSlug: "nextjs-saas-development",
-    serviceName: "Next.js SaaS Development",
+    serviceName: "AI Automation Solutions",
+  },
+  {
+    slug: "dental-clinic-website-features-appointments",
+    title: "What Should a Dental Clinic Website Include to Get More Appointments?",
+    description:
+      "A dental clinic website should make booking effortless: clear treatments, online appointment requests, real team photos, reviews, opening hours and local Google visibility.",
+    keywords: [
+      "dental clinic website",
+      "dentist website features",
+      "online dental appointments",
+      "clinic website design",
+    ],
+    date: "2026-12-16",
+    readingTime: "5 min read",
+    category: "Websites",
+    intro:
+      "When someone has tooth pain or needs a check-up, they usually search on their phone and contact the clinic that answers their questions first. A dental clinic website earns appointments when it does three things well: it explains treatments in plain language, it makes booking take less than a minute, and it gives a nervous patient enough trust to press the call or booking button.",
+    sections: [
+      {
+        heading: "What patients check before they book",
+        paragraphs: [
+          "Before booking, most patients look for the same basics: which treatments you offer, where you are, when you are open, and whether other patients trust you. If any of that is hard to find on a phone, they move on to the next clinic in the search results.",
+        ],
+        list: [
+          "A clear list of treatments, each explained in simple words",
+          "Opening hours, address and a Google Maps link for directions",
+          "Real photos of your clinic and team, not only stock images",
+          "Patient reviews that visitors can read without leaving the page",
+          "A visible call button and booking button on every page",
+        ],
+      },
+      {
+        heading: "Make booking effortless",
+        paragraphs: [
+          "Booking should never feel like paperwork. A short appointment-request form — name, phone number, treatment and preferred time — is enough for your front desk to call back and confirm. WhatsApp booking works well too, as long as the button opens a chat with a ready-made message so the patient does not have to think about what to write.",
+          "Reminder messages before the appointment and a simple way to reschedule also help your schedule stay full, because patients who can easily move an appointment are less likely to simply not show up.",
+        ],
+      },
+      {
+        heading: "Explain treatments like you would in the chair",
+        paragraphs: [
+          "Pages for treatments such as implants, braces, root canal and teeth whitening should answer the questions patients actually ask: what happens during the procedure, how many visits it takes, and what recovery is like. Plain, honest explanations reduce fear and bring better-informed patients to your clinic.",
+          "These treatment pages also help Google understand what your clinic does, so you can appear when people nearby search for that exact treatment instead of only for your clinic name.",
+        ],
+      },
+      {
+        heading: "Be findable on Google in your area",
+        paragraphs: [
+          "A fast, mobile-first website with your services, location and opening hours marked up clearly helps both Google Search and AI search tools recommend your clinic. Keep your Google Business Profile details identical to your website — same name, address, phone number and hours — so patients never get confused.",
+          "This is how I build clinic and business websites: fast Next.js pages, search-friendly structure, and booking paths designed around the patient. If you are not sure what your current website is missing, start with my free AI website audit and I will point out the priority fixes.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Does a dental clinic need online booking?",
+        answer:
+          "It helps a lot. Many patients search outside clinic hours, and a simple appointment-request form or WhatsApp button lets them reach you then, instead of waiting until morning and possibly choosing another clinic.",
+      },
+      {
+        question: "What is the most important page on a dentist website?",
+        answer:
+          "The treatments pages. Each treatment explained clearly, with an easy booking button, is what turns a worried searcher into a booked patient — and what helps Google show your clinic for treatment searches in your area.",
+      },
+    ],
+    serviceSlug: "ai-website-development-pakistan",
+    serviceName: "AI Website Development in Pakistan",
   },
 ];
 

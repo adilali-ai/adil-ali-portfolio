@@ -1,6 +1,6 @@
 // Genuine Google credentials earned by Adil Ali on Coursera.
 // Each verifyUrl is the public verification link printed on the certificate
-// (or the Credly badge link), so clients can confirm the credential directly.
+// (or the Credly badge link), so anyone can confirm the credential directly.
 export const certificates = [
   {
     name: "Google AI Essentials",

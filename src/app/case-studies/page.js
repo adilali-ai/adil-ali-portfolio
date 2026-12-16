@@ -4,9 +4,9 @@ import CaseStudies from "@/components/CaseStudies";
 import { siteName, siteUrl } from "@/lib/seo";
 
 export const metadata = {
-  title: "Case Studies — AI Websites, SaaS, AI Video & Automation",
+  title: "Case Studies — AI Video, Social Media, Websites & Automation",
   description:
-    "Case studies of Adil Ali's genuine projects: portfolio SEO rebuild, AQUAINTEL AI, TaleemHub and Toonimals AI video — challenge, solution, tools and results.",
+    "Case studies of Adil Ali's genuine projects: Toonimals, Ilm Nama, Facebook Reel analytics, portfolio SEO rebuild, AQUAINTEL AI and TaleemHub — challenge, solution, tools and dated results.",
   keywords: ["AI project case studies", "Next.js case study", "AI video case study", "Adil Ali projects"],
   alternates: {
     canonical: `${siteUrl}/case-studies/`,

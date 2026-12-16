@@ -15,7 +15,7 @@ export default function Blog() {
               AI, Websites &amp; Automation Insights
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted">
-              Practical articles by Adil Ali on AI websites, SaaS, AI video and
+              Practical articles by Adil Ali on AI video, social media, websites and
               business automation — written for founders and small businesses.
             </p>
           </div>

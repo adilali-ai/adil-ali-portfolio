@@ -98,7 +98,7 @@ export default function ArticlePage({ article }) {
                 <Link href={`/${article.serviceSlug}/`} className="font-semibold text-gold">
                   {article.serviceName}
                 </Link>{" "}
-                for clients in Pakistan and worldwide. Email{" "}
+                available for remote projects in Pakistan and worldwide. Email{" "}
                 <a href="mailto:adilpst2020@gmail.com" className="font-semibold text-gold">
                   adilpst2020@gmail.com
                 </a>{" "}

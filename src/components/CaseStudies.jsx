@@ -15,8 +15,9 @@ export default function CaseStudies() {
               Real Projects, Real Process
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted">
-              How Adil Ali builds AI websites, SaaS, AI video and automation —
-              shown through his own genuine projects, without invented numbers.
+              How Adil Ali produces AI video and social content and builds
+              websites — shown through his own genuine projects, with dated,
+              verifiable numbers only.
             </p>
           </div>
         </Reveal>

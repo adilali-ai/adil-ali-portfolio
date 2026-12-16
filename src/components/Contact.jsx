@@ -10,7 +10,7 @@ export default function Contact() {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
-    service: "AI Website Development with Next.js",
+    service: "AI Video Production",
     message: "",
   });
   const [submitted, setSubmitted] = useState(false);
@@ -46,8 +46,9 @@ export default function Contact() {
                 Hire Adil Ali for Your Next AI Project
               </h2>
               <p className="mt-4 text-base leading-relaxed text-muted">
-                Share your AI website, SaaS, AI video, or automation goals and timeline.
-                Adil Ali works remotely from Pakistan with clients worldwide.
+                Share your video, Shorts/Reels, social media, website or automation
+                goals and timeline. Adil Ali works remotely from Pakistan and is
+                available for projects worldwide.
               </p>
 
               {/* Prominent WhatsApp CTA */}
@@ -107,7 +108,7 @@ export default function Contact() {
                     Location &amp; Coverage
                   </p>
                   <p className="mt-1 text-sm text-ink">
-                    Mansehra, Pakistan · Serving USA, UK, UAE &amp; Global Clients
+                    Mansehra, Pakistan · Remote projects: Pakistan, USA, UK, Canada, Australia &amp; worldwide
                   </p>
                 </div>
               </div>
@@ -183,12 +184,12 @@ export default function Contact() {
                     onChange={handleChange}
                     className={inputClass}
                   >
-                    <option value="AI Website Development with Next.js">AI Website Development with Next.js</option>
-                    <option value="SaaS Development">SaaS Development</option>
-                    <option value="AI Video Creation & Voiceover">AI Video Creation &amp; Voiceover</option>
+                    <option value="AI Video Production">AI Video Production</option>
+                    <option value="YouTube Shorts & Reels Production">YouTube Shorts &amp; Reels Production</option>
+                    <option value="Social Media Management">Social Media Management</option>
+                    <option value="Promotional Video">Promotional Video</option>
+                    <option value="Portfolio / Business Website">Portfolio / Business Website</option>
                     <option value="AI Workflow & Business Automation">AI Workflow &amp; Business Automation</option>
-                    <option value="SEO, GEO & AEO">SEO, GEO &amp; AEO</option>
-                    <option value="Full Digital Package">Full Digital Package</option>
                   </select>
                 </div>
 

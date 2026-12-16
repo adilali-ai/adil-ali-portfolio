@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const socialImageAlt =
-  "Adil Ali, AI Creator and Digital Entrepreneur — AI Video, Automation, SaaS and Web Development";
+  "Adil Ali, AI Creator and Digital Entrepreneur — AI Video, Shorts, Social Media and Websites";
 export const socialImageSize = { width: 1200, height: 630 };
 export const socialImageContentType = "image/png";
 
@@ -54,7 +54,7 @@ export function createSocialImage() {
             lineHeight: 1.3,
           }}
         >
-          AI Video · Automation · SaaS · Web Development
+          AI Video · Shorts & Reels · Social Media · Websites
         </div>
         <div
           style={{

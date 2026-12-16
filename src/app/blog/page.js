@@ -4,9 +4,9 @@ import Blog from "@/components/Blog";
 import { siteName, siteUrl } from "@/lib/seo";
 
 export const metadata = {
-  title: "Blog — AI, Websites, SaaS & Automation Insights",
+  title: "Blog — AI Video, Social Media, Websites & Automation",
   description:
-    "Practical articles by Adil Ali on AI website development, Next.js SaaS, AI video creation and n8n business automation for founders and small businesses.",
+    "Practical articles by Adil Ali on AI video, short-form content, social media, websites and n8n business automation for founders and small businesses.",
   keywords: [
     "AI website blog",
     "Next.js blog",
@@ -19,9 +19,9 @@ export const metadata = {
     languages: { en: `${siteUrl}/blog/`, "x-default": `${siteUrl}/blog/` },
   },
   openGraph: {
-    title: "Blog — AI, Websites, SaaS & Automation Insights | Adil Ali",
+    title: "Blog — AI Video, Social Media, Websites & Automation | Adil Ali",
     description:
-      "Practical articles by Adil Ali on AI websites, SaaS, AI video and business automation.",
+      "Practical articles by Adil Ali on AI video, social media, websites and business automation.",
     url: `${siteUrl}/blog/`,
     siteName,
     locale: "en_US",
@@ -29,9 +29,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Blog — AI, Websites, SaaS & Automation Insights | Adil Ali",
+    title: "Blog — AI Video, Social Media, Websites & Automation | Adil Ali",
     description:
-      "Practical articles by Adil Ali on AI websites, SaaS, AI video and business automation.",
+      "Practical articles by Adil Ali on AI video, social media, websites and business automation.",
   },
 };
 

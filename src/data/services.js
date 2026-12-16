@@ -4,7 +4,7 @@ export const servicePages = [
     name: "AI Website Development",
     title: "AI Website Development in Pakistan",
     description:
-      "Hire Adil Ali, an AI website developer in Pakistan, for fast Next.js websites with SEO, GEO and AEO structure, AI features and conversion-focused design for clients worldwide.",
+      "Hire Adil Ali, an AI website developer in Pakistan, for fast Next.js websites with SEO, GEO and AEO structure, AI features and conversion-focused design, available for remote projects worldwide.",
     keywords: [
       "AI website developer Pakistan",
       "AI website development Pakistan",
@@ -15,7 +15,7 @@ export const servicePages = [
     ],
     h1: "AI Website Development in Pakistan by Adil Ali",
     intro:
-      "Adil Ali is an AI website developer based in Mansehra, Pakistan, building fast, search-friendly websites with Next.js and React for founders and businesses in Pakistan, the USA, UK, UAE and worldwide. Every website is structured for Google SEO, AI search (GEO) and answer engines (AEO), so customers and AI assistants can find and understand your business.",
+      "Adil Ali is an AI website developer based in Mansehra, Pakistan, building fast, search-friendly websites with Next.js and React for founders and businesses, available for remote projects in Pakistan, the USA, UK, Canada, Australia and worldwide. Every website is structured for Google SEO, AI search (GEO) and answer engines (AEO), so customers and AI assistants can find and understand your business.",
     deliverables: [
       "Custom Next.js and React website or landing page",
       "Technical SEO: metadata, canonical URLs, sitemap and robots setup",
@@ -35,7 +35,7 @@ export const servicePages = [
       {
         question: "Who is an AI website developer in Pakistan?",
         answer:
-          "Adil Ali is an AI creator and Next.js developer based in Mansehra, Pakistan. He builds AI-powered websites, SaaS products, AI videos and automation systems for clients in Pakistan and worldwide.",
+          "Adil Ali is an AI creator and Next.js developer based in Mansehra, Pakistan. He produces AI videos and short-form content, manages social media, and builds websites and automation, available for remote projects in Pakistan and worldwide.",
       },
       {
         question: "What does an AI website include?",
@@ -43,9 +43,9 @@ export const servicePages = [
           "An AI website combines a fast modern website with AI features such as chat assistants, smart lead forms and automated content, plus SEO, GEO and AEO structure so Google and AI search engines can index and cite it.",
       },
       {
-        question: "Can Adil Ali build a website for clients outside Pakistan?",
+        question: "Can Adil Ali build a website for a business outside Pakistan?",
         answer:
-          "Yes. Adil Ali works remotely with clients in the USA, UK, UAE, Europe and worldwide, communicating in English and Urdu.",
+          "Yes. Adil Ali works remotely and is available for projects in the USA, UK, Canada, Australia and worldwide, communicating in English and Urdu.",
       },
       {
         question: "How do I start a website project with Adil Ali?",
@@ -56,65 +56,65 @@ export const servicePages = [
   },
   {
     slug: "nextjs-saas-development",
-    name: "Next.js SaaS Development",
-    title: "Next.js SaaS Development Services",
+    name: "AI Automation Solutions",
+    title: "AI Automation Solutions for Small Businesses",
     description:
-      "Hire Adil Ali, a SaaS developer in Pakistan, to build Next.js SaaS products with dashboards, authentication, APIs and Stripe billing for founders worldwide.",
+      "Practical AI automation solutions by Adil Ali in Pakistan: lead handling and routing, content workflows, CRM, email and spreadsheet sync, and notifications with n8n, Make and ChatGPT — available for remote projects worldwide.",
     keywords: [
-      "SaaS developer Pakistan",
-      "Next.js SaaS development",
-      "hire SaaS developer",
-      "SaaS builder",
-      "Stripe billing developer",
-      "MVP development Pakistan",
+      "AI automation solutions",
+      "business automation Pakistan",
+      "lead handling automation",
+      "CRM automation services",
+      "content workflow automation",
+      "n8n Make automation",
     ],
-    h1: "Next.js SaaS Development Services by Adil Ali",
+    h1: "AI Automation Solutions by Adil Ali",
     intro:
-      "Adil Ali is a SaaS builder and Next.js developer in Pakistan who helps founders turn product ideas into working SaaS applications with dashboards, user accounts, APIs and Stripe subscription billing. He builds remotely for clients in Pakistan, the USA, UK, UAE and worldwide.",
+      "AI Automation Solutions are packaged, practical systems for one repetitive job at a time — capturing and routing leads, keeping CRM, email and spreadsheets in sync, drafting content and replies for human approval, and sending the right notification at the right moment. Adil Ali builds these with n8n, Make and ChatGPT workflows, available for remote projects in Pakistan, the USA, UK, Canada, Australia and worldwide. For the detailed service scope, see the AI Automation Services page on this website.",
     deliverables: [
-      "SaaS MVP architecture with Next.js and React",
-      "User authentication, roles and protected dashboards",
-      "Stripe subscriptions, checkout and billing webhooks",
-      "REST APIs and third-party integrations",
-      "Admin panels, analytics views and reporting screens",
-      "Deployment, SEO basics and launch support",
+      "Lead capture, routing and follow-up reminder system",
+      "CRM, email and spreadsheet sync so records stay consistent",
+      "Content workflow: research notes to draft posts and captions for approval",
+      "AI reply drafting with a human approval step before sending",
+      "WhatsApp and email notifications for new enquiries and deadlines",
+      "Simple reporting summary delivered on a schedule",
     ],
     useCases: [
-      "Founders validating a SaaS idea with a working MVP",
-      "AI tools and dashboards powered by ChatGPT workflows",
-      "Subscription products that need Stripe billing",
-      "Internal business tools replacing spreadsheets and manual work",
+      "Local businesses losing enquiries because follow-up is manual",
+      "Creators and educators repeating the same content preparation steps",
+      "Small teams copying data between forms, email, CRM and spreadsheets",
+      "Owners who want a daily summary instead of checking five tools",
     ],
-    tools: ["Next.js", "React", "Stripe", "APIs", "ChatGPT", "Netlify"],
+    tools: ["n8n", "Make", "ChatGPT", "Prompt Engineering", "APIs", "Webhooks"],
     faqs: [
       {
-        question: "Can I hire Adil Ali to build a SaaS product?",
+        question: "What is an AI automation solution?",
         answer:
-          "Yes. Adil Ali builds Next.js SaaS products and MVPs with dashboards, authentication, APIs and Stripe billing for founders in Pakistan and worldwide.",
+          "It is a small, focused system that automates one repetitive business job — for example routing new leads, syncing a CRM with a spreadsheet, or drafting replies for approval — using n8n, Make and ChatGPT workflows.",
       },
       {
-        question: "What technology does Adil Ali use for SaaS development?",
+        question: "How is this different from AI Automation Services?",
         answer:
-          "Adil Ali builds SaaS products with Next.js and React, integrates Stripe for subscription billing, and connects AI features using ChatGPT workflows and automation tools such as n8n and Make.",
+          "This page describes ready-to-scope solution packages. The AI Automation Services page on this website covers the underlying service in detail: workflow design, integrations and prompt engineering.",
       },
       {
-        question: "Does Adil Ali build AI-powered SaaS tools?",
+        question: "Will automation send messages without my approval?",
         answer:
-          "Yes. His genuine projects include AQUAINTEL AI and TaleemHub, and he combines SaaS development with AI content, prompt engineering and workflow automation.",
+          "No. Reply and content workflows are set up with a human approval step, so nothing is sent to your customers until you approve it.",
       },
       {
-        question: "How do I start a SaaS project?",
+        question: "How do I start with an automation solution?",
         answer:
-          "Share your product idea, target users and must-have features through the contact form, email adilpst2020@gmail.com, or WhatsApp +92 347 5141026.",
+          "Describe the manual task that wastes your time through the contact form, email adilpst2020@gmail.com, or WhatsApp +92 347 5141026. You will get a clear scope before any work starts.",
       },
     ],
   },
   {
     slug: "ai-video-creation-services",
-    name: "AI Video Creation",
-    title: "AI Video Creation Services with Google Flow",
+    name: "AI Video, Shorts & Social Media",
+    title: "AI Video, Shorts, Reels & Social Media Services",
     description:
-      "Hire Adil Ali, an AI video creator in Pakistan, for Google Flow AI videos, ElevenLabs voiceovers and CapCut editing for brands, education and social media worldwide.",
+      "Hire Adil Ali, an AI video creator in Pakistan, for AI promotional videos, YouTube Shorts and Reels production, and social media management for businesses and creators worldwide.",
     keywords: [
       "AI video creator Pakistan",
       "Google Flow AI video creator",
@@ -122,35 +122,46 @@ export const servicePages = [
       "ElevenLabs voiceover services",
       "CapCut video editor",
       "AI promotional video",
+      "YouTube Shorts production",
+      "Instagram Reels production",
+      "social media management Pakistan",
     ],
-    h1: "AI Video Creation Services by Adil Ali",
+    h1: "AI Video, Shorts, Reels & Social Media Services by Adil Ali",
     intro:
-      "Adil Ali is an AI video creator in Pakistan producing cinematic AI videos with Google Flow, professional voiceovers with ElevenLabs and polished editing in CapCut. His genuine AI video work includes Toonimals, a cinematic 3D animal-guardian adventure project, and the Advanced ChatGPT Workflow educational video series.",
+      "Adil Ali is an AI video creator in Pakistan producing promotional AI videos, YouTube Shorts and Reels, and monthly social media content, with voiceovers in English and Urdu and captions checked before publishing. His genuine work includes his own channels Toonimals, Ilm Nama and Chacha Markhor; one of his Facebook Reels reached 17,897 views, recorded on 15 December 2026.",
     deliverables: [
       "AI promotional and product videos with Google Flow",
       "Cinematic storytelling and scene-by-scene prompt direction",
       "ElevenLabs AI voiceovers in English and Urdu",
       "CapCut editing, captions and social-media formats",
       "Vertical Reels, Shorts and horizontal YouTube versions",
+      "Monthly Shorts/Reels packages with posting on up to 2 platforms",
+      "Captions, hashtags and a simple monthly performance report",
       "Educational and explainer video series",
     ],
     useCases: [
       "Brands that need scroll-stopping AI ad and promo videos",
       "YouTube channels and educators creating AI video series",
       "Businesses explaining services with AI presenter videos",
-      "Social media teams needing regular Reels and Shorts",
+      "Local businesses — restaurants, clinics, salons, real estate, academies — needing regular Reels and Shorts",
+      "Creators who want a consistent short-form posting rhythm",
     ],
     tools: ["Google Flow", "ElevenLabs", "CapCut", "ChatGPT", "Prompt Engineering"],
     faqs: [
       {
         question: "Who creates AI videos with Google Flow in Pakistan?",
         answer:
-          "Adil Ali is an AI creator in Mansehra, Pakistan, who creates AI videos using Google Flow, ElevenLabs voice generation and CapCut editing for clients worldwide.",
+          "Adil Ali is an AI creator in Mansehra, Pakistan, who creates AI videos using Google Flow, ElevenLabs voice generation and CapCut editing, available for remote projects worldwide.",
       },
       {
         question: "What AI video services does Adil Ali offer?",
         answer:
-          "Adil Ali offers AI promotional videos, educational videos, cinematic storytelling, ElevenLabs voiceovers in English and Urdu, and CapCut editing with captions for YouTube, Reels and Shorts.",
+          "Adil Ali offers AI promotional videos, YouTube Shorts and Reels production, social media management, educational videos, and voiceovers in English and Urdu with captions checked before publishing.",
+      },
+      {
+        question: "What are the starting prices for Shorts and Reels packages?",
+        answer:
+          "International starting packages: a 3-Shorts pilot from $149, 8 Shorts/Reels per month from $299, 12 plus posting from $449/month, and 20 plus management from $699/month. Pakistan starting packages: a 4-Reels pilot from PKR 12,000, starter from PKR 25,000/month, and growth from PKR 40,000/month. The final quotation is confirmed before work starts.",
       },
       {
         question: "What is Toonimals?",
@@ -173,14 +184,14 @@ export const servicePages = [
     keywords: [
       "AI automation specialist Pakistan",
       "business automation services",
-      "n8n automation expert",
+      "n8n automation services",
       "Make automation specialist",
       "ChatGPT workflow consultant",
       "AI workflow automation",
     ],
     h1: "AI Automation Services by Adil Ali",
     intro:
-      "Adil Ali is an AI automation specialist in Pakistan building business automation systems with n8n, Make and ChatGPT workflows. He helps businesses automate lead handling, content tasks, CRM updates, notifications and repetitive operations, working remotely for clients in Pakistan, the USA, UK, UAE and worldwide.",
+      "Adil Ali is an AI automation specialist in Pakistan building business automation systems with n8n, Make and ChatGPT workflows. He helps businesses automate lead handling, content tasks, CRM updates, notifications and repetitive operations, available for remote projects in Pakistan, the USA, UK, Canada, Australia and worldwide.",
     deliverables: [
       "n8n and Make workflow design and setup",
       "ChatGPT-powered content, reply and summary automation",
@@ -200,7 +211,7 @@ export const servicePages = [
       {
         question: "Who is an AI automation specialist in Pakistan?",
         answer:
-          "Adil Ali is an AI creator and automation specialist based in Mansehra, Pakistan, building n8n, Make and ChatGPT workflow automation for clients worldwide.",
+          "Adil Ali is an AI creator and automation specialist based in Mansehra, Pakistan, building n8n, Make and ChatGPT workflow automation, available for remote projects worldwide.",
       },
       {
         question: "What business tasks can AI automation handle?",

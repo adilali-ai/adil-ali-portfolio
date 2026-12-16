@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 
 /**
- * Gentle fade-up on scroll (0.6s, slow, Apple/Stripe feel).
+ * Gentle fade-up on scroll (0.6s, slow, Apple feel).
  */
 export default function Reveal({ children, className = "", delay = 0 }) {
   const ref = useRef(null);

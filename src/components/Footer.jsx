@@ -17,7 +17,7 @@ export default function Footer() {
                   Adil Ali
                 </p>
                 <p className="text-xs break-words text-white/65">
-                  AI Creator · Next.js Developer · SaaS Builder · Automation Specialist
+                  AI Creator · AI Video & Shorts Producer · Social Media · Web & Automation
                 </p>
               </div>
             </div>
@@ -38,9 +38,6 @@ export default function Footer() {
             </Link>
             <Link href="/#process" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               Process
-            </Link>
-            <Link href="/#testimonials" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
-              Testimonials
             </Link>
             <Link href="/#faq" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
               FAQ
@@ -65,7 +62,7 @@ export default function Footer() {
             AI Website Development in Pakistan
           </Link>
           <Link href="/nextjs-saas-development/" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
-            Next.js SaaS Development
+            AI Automation Solutions
           </Link>
           <Link href="/ai-video-creation-services/" className="inline-flex min-h-11 items-center py-2 transition-colors duration-300 hover:text-gold">
             AI Video Creation Services
@@ -76,7 +73,7 @@ export default function Footer() {
         </nav>
 
         <div className="mt-8 flex flex-col gap-4 text-xs text-white/60 sm:flex-row sm:items-center sm:justify-between">
-          <p className="break-words">© 2026 Adil Ali. AI Creator in Mansehra, Pakistan · Serving Clients Worldwide.</p>
+          <p className="break-words">© 2026 Adil Ali. AI Creator in Mansehra, Pakistan · Available for remote projects worldwide.</p>
           <div className="flex min-w-0 flex-wrap items-center gap-x-5 gap-y-2">
             <a
               href="mailto:adilpst2020@gmail.com"

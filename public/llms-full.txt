@@ -1,14 +1,14 @@
 # Adil Ali Portfolio — Fact Sheet
 
-> Adil Ali is an AI creator and digital entrepreneur based in Mansehra, Khyber Pakhtunkhwa, Pakistan. He builds AI-powered websites, SaaS products, AI videos, and business automation systems for clients in Pakistan and worldwide.
+> Adil Ali is an AI creator and digital entrepreneur based in Mansehra, Khyber Pakhtunkhwa, Pakistan. He produces AI videos, YouTube Shorts and Reels, manages social media content, and builds websites and business automation. He is available for remote projects in Pakistan and worldwide.
 
 Canonical URL: https://adilali-studio.netlify.app/
-Last updated: 2026-12-09
+Last updated: 2026-12-16
 
 ## Identity
 
 - Name: Adil Ali
-- Roles: AI Creator, Digital Entrepreneur, Next.js Developer, SaaS Builder, AI Video Creator, Automation Specialist
+- Roles: AI Creator, Digital Entrepreneur, AI Video Creator, Shorts & Reels Producer, Social Media Manager, Next.js Developer, Automation Specialist
 - Location: Mansehra, Khyber Pakhtunkhwa, Pakistan
 - Languages: English and Urdu
 - Official LinkedIn: https://www.linkedin.com/in/adilaliai/
@@ -16,42 +16,56 @@ Last updated: 2026-12-09
 
 ## Services
 
-### AI website development
+### AI video production and promotional videos (primary)
 
-Adil Ali builds responsive, search-friendly AI-powered websites and landing pages with Next.js and React. Website work can include technical SEO, structured data, responsive design, dashboards, and conversion-focused contact flows.
+Adil Ali produces AI promotional, educational and explainer videos with script, moving AI scenes, voiceover in English and Urdu, and captions checked before publishing.
 
-### SaaS development
+### YouTube Shorts and Reels production (primary)
 
-Adil Ali builds SaaS products and web applications with modern interfaces, dashboards, APIs, authentication, subscriptions, and Stripe billing where a project requires them.
+Monthly short-form video production for YouTube Shorts, Instagram/Facebook Reels and TikTok, with hooks, synced captions and platform-ready formats.
 
-### AI video and voiceover
+### Social media management (primary)
 
-Adil Ali creates AI videos with Google Flow, voiceovers with ElevenLabs, and edits promotional, educational, and social videos with CapCut.
+Content planning, posting on up to two platforms, captions and hashtags, and a simple monthly performance report.
 
-### ChatGPT workflows and prompt engineering
-
-Adil Ali designs practical ChatGPT workflows and prompts for content, education, research, and business operations.
-
-### Business automation
+### AI business automation (secondary)
 
 Adil Ali designs AI and workflow automation for repetitive tasks, including lead handling, content workflows, CRM updates, notifications, and connections between tools such as n8n, Make, email, and spreadsheets.
 
-## Genuine projects
+### Portfolio and business websites (secondary)
 
+Adil Ali builds responsive, search-friendly websites and landing pages with Next.js and React, including technical SEO, structured data, and contact/WhatsApp flows.
+
+## Starting packages
+
+International: 3-Shorts pilot from $149; 8 Shorts/Reels per month from $299; 12 plus posting from $449/month; 20 plus management from $699/month.
+Pakistan: 4-Reels pilot from PKR 12,000; starter (8 Reels + 8 posts) from PKR 25,000/month; growth (12 Reels + 12 posts + posting) from PKR 40,000/month.
+Final quotation is confirmed before work starts.
+
+## Own projects (portfolio case studies, not client work)
+
+- Toonimals: cinematic 3D animal guardian adventures and an AI-powered YouTube Shorts project.
+- Ilm Nama: Urdu educational YouTube channel with Shorts and long-form video.
+- Chacha Markhor: talking-animal TikTok series.
 - AQUAINTEL AI: an AI-powered project created by Adil Ali.
 - TaleemHub: an AI website and automation project.
-- Toonimals: cinematic 3D animal guardian adventures and an AI-powered YouTube project.
 - Advanced ChatGPT Workflow: an educational video series.
 - Personal portfolio: https://adilali-studio.netlify.app/
 
+Concept demonstrations shown on the website are labelled as demonstrations and are not client projects. No client names, testimonials, revenue claims or client results are claimed anywhere on the website.
+
+## Verified analytics (dated)
+
+- Facebook Reel (winter daylight explainer) on Adil Ali's own account: 17,897 views, 99.2% from non-followers, recorded 15 December 2026.
+
 ## Skills and tools
 
-- Next.js and React
-- Tailwind CSS and responsive UI systems
-- SaaS architecture and Stripe billing
-- Google Flow AI video generation
-- ElevenLabs AI voice generation
-- CapCut video editing
+- Google Flow AI video generation and moving AI clips
+- ElevenLabs and Kokoro AI voice generation (English and Urdu)
+- CapCut video editing, Remotion animation, FFmpeg finishing
+- Whisper caption timing and pronunciation checking
+- YouTube, Facebook, Instagram, TikTok and LinkedIn content operations
+- Next.js and React, Tailwind CSS
 - ChatGPT workflows and prompt engineering
 - n8n and Make workflow automation
 - Technical SEO, structured data, and web performance
@@ -74,35 +88,31 @@ Adil Ali has earned nine Google credentials on Coursera, each with a public veri
 
 ### Who is Adil Ali?
 
-Adil Ali is an AI creator and digital entrepreneur based in Mansehra, Pakistan. He builds AI-powered websites, SaaS products, AI videos, and business automation systems for clients in Pakistan and worldwide.
+Adil Ali is an AI creator and digital entrepreneur based in Mansehra, Pakistan. He produces AI videos, YouTube Shorts and Reels, manages social media content, and builds websites and business automation, available for remote projects in Pakistan and worldwide.
 
 ### What services does Adil Ali offer?
 
-Adil Ali offers AI website development with Next.js, SaaS development, AI video creation, AI voiceovers, ChatGPT workflows, prompt engineering, and workflow automation with tools such as n8n and Make.
+Primary: AI video production, YouTube Shorts and Reels production, social media management, and promotional videos. Secondary: AI business automation and portfolio/business websites.
 
-### Can I hire Adil Ali for a Next.js website or SaaS product?
+### What are Adil Ali's starting prices?
 
-Yes. Adil Ali builds responsive Next.js websites and SaaS products with modern interfaces, dashboards, APIs, authentication, and Stripe billing where a project requires them.
+International: 3-Shorts pilot from $149, 8 Shorts/Reels per month from $299, 12 plus posting from $449/month, 20 plus management from $699/month. Pakistan: 4-Reels pilot from PKR 12,000, starter from PKR 25,000/month, growth from PKR 40,000/month. Final quotation is confirmed before work starts.
 
 ### Does Adil Ali create AI videos and voiceovers?
 
-Yes. Adil Ali creates AI videos with Google Flow, voiceovers with ElevenLabs, and edits social and promotional videos with CapCut for creators, educators, and businesses.
-
-### What business automation services are available?
-
-Adil Ali designs AI and workflow automation for repetitive business tasks, including lead handling, content workflows, CRM updates, notifications, and connections between tools such as n8n, Make, email, and spreadsheets.
+Yes. Adil Ali creates AI videos with Google Flow and moving AI clips, voiceovers in English and Urdu, and edits social and promotional videos with captions.
 
 ### Which projects has Adil Ali created?
 
-Adil Ali's projects include AQUAINTEL AI, TaleemHub, Toonimals, an Advanced ChatGPT Workflow educational video series, and this personal portfolio website.
+His genuine projects include his own channels Toonimals, Ilm Nama and Chacha Markhor, plus AQUAINTEL AI, TaleemHub, an Advanced ChatGPT Workflow educational video series, and this portfolio website.
 
 ### Where is Adil Ali based, and does he work remotely?
 
-Adil Ali is based in Mansehra, Khyber Pakhtunkhwa, Pakistan, and works remotely with clients in Pakistan, the USA, the UK, the UAE, Europe, and other international markets.
+Adil Ali is based in Mansehra, Khyber Pakhtunkhwa, Pakistan, and is available for remote projects in Pakistan, the USA, the UK, Canada, Australia, and other international markets.
 
 ### How can I contact Adil Ali about a project?
 
-You can contact Adil Ali by email at adilpst2020@gmail.com or on WhatsApp at +92 347 5141026 with a short description of your website, SaaS, AI video, or automation project.
+You can contact Adil Ali by email at adilpst2020@gmail.com or on WhatsApp at +92 347 5141026 with a short description of your video, social media, website, or automation project.
 
 ## Contact
 
@@ -110,27 +120,34 @@ You can contact Adil Ali by email at adilpst2020@gmail.com or on WhatsApp at +92
 - Email: adilpst2020@gmail.com
 - WhatsApp: +92 347 5141026
 - Location: Mansehra, Khyber Pakhtunkhwa, Pakistan
-- Service area: Pakistan and remote clients worldwide
+- Availability: Remote projects in Pakistan, the USA, the UK, Canada, Australia, and worldwide
 
 ## Service pages
+
+- AI Video, Shorts, Reels & Social Media Services: https://adilali-studio.netlify.app/ai-video-creation-services/
 - AI Website Development in Pakistan: https://adilali-studio.netlify.app/ai-website-development-pakistan/
-- Next.js SaaS Development Services: https://adilali-studio.netlify.app/nextjs-saas-development/
-- AI Video Creation Services: https://adilali-studio.netlify.app/ai-video-creation-services/
+- AI Automation Solutions (packaged systems for lead handling, content workflows, CRM/email/spreadsheet sync and notifications): https://adilali-studio.netlify.app/nextjs-saas-development/
 - AI Automation Services: https://adilali-studio.netlify.app/ai-automation-services/
 
 ## Blog articles
+
 - Blog: https://adilali-studio.netlify.app/blog/
 - How Much Does a Restaurant Website Cost in 2026?: https://adilali-studio.netlify.app/blog/how-much-does-a-restaurant-website-cost/
 - How AI Video Helps Small Businesses Get More Customers: https://adilali-studio.netlify.app/blog/ai-video-for-business-benefits/
 - 5 Business Tasks You Can Automate with n8n and AI: https://adilali-studio.netlify.app/blog/n8n-automation-save-time/
 - Next.js vs WordPress: Which Is Better for Your Business Website?: https://adilali-studio.netlify.app/blog/nextjs-vs-wordpress-business-website/
+- What Should a Dental Clinic Website Include to Get More Appointments?: https://adilali-studio.netlify.app/blog/dental-clinic-website-features-appointments/
 
 ## Free offer
+
 - Free AI Website Audit: https://adilali-studio.netlify.app/free-ai-website-audit/ — Adil Ali personally reviews a business website's speed, Google SEO, AI search readiness and conversion basics and sends a short report with priority fixes, free and with no obligation.
 
 ## Case studies
+
 - Case studies: https://adilali-studio.netlify.app/case-studies/
+- Toonimals: https://adilali-studio.netlify.app/case-studies/toonimals/
+- Ilm Nama: https://adilali-studio.netlify.app/case-studies/ilm-nama/
+- Facebook Reel analytics: https://adilali-studio.netlify.app/case-studies/facebook-reel-winter-daylight/
 - Portfolio SEO rebuild: https://adilali-studio.netlify.app/case-studies/adil-ali-studio-portfolio-seo/
 - AQUAINTEL AI: https://adilali-studio.netlify.app/case-studies/aquaintel-ai/
 - TaleemHub: https://adilali-studio.netlify.app/case-studies/taleemhub/
-- Toonimals: https://adilali-studio.netlify.app/case-studies/toonimals/

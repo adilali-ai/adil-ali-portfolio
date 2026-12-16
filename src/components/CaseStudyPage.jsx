@@ -55,6 +55,18 @@ export default function CaseStudyPage({ study }) {
                 {study.title}
               </h1>
               <p className="mt-6 text-base leading-relaxed text-muted sm:text-lg">{study.intro}</p>
+              {study.project?.toLowerCase().includes("own") && (
+                <p className="mt-4 inline-block rounded-lg border border-gold/30 bg-gold/10 px-3 py-2 text-xs font-semibold text-ink">
+                  Own project — portfolio case study, not client work.
+                </p>
+              )}
+              {study.externalLink && (
+                <p className="mt-4">
+                  <a href={study.externalLink} target="_blank" rel="noopener noreferrer" className="font-semibold text-gold">
+                    {study.externalLinkLabel || "View the actual content"} ↗
+                  </a>
+                </p>
+              )}
             </Reveal>
 
             <section className="mt-12">
