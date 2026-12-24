@@ -4,6 +4,7 @@ import Stats from "@/components/Stats";
 import About from "@/components/About";
 import Skills from "@/components/Skills";
 import Services from "@/components/Services";
+import FeaturedShowreel from "@/components/FeaturedShowreel";
 import SelectedWork from "@/components/SelectedWork";
 import CaseStudies from "@/components/CaseStudies";
 import Certificates from "@/components/Certificates";
@@ -24,6 +25,7 @@ export default function Home() {
         <About />
         <Skills />
         <Services />
+        <FeaturedShowreel />
         <SelectedWork />
         <CaseStudies />
         <Certificates />

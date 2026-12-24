@@ -3,7 +3,7 @@
 > Adil Ali is an AI creator and digital entrepreneur based in Mansehra, Pakistan. He produces AI videos, YouTube Shorts and Reels, manages social media content, and builds websites and business automation. He is available for remote projects in Pakistan and worldwide.
 
 Canonical website: https://adilali-studio.netlify.app/
-Last updated: 2026-12-16
+Last updated: 2026-12-23
 Languages: English and Urdu
 
 ## Core services
@@ -86,6 +86,7 @@ Adil Ali has earned nine Google credentials on Coursera, each with a public veri
 - 5 Business Tasks You Can Automate with n8n and AI: https://adilali-studio.netlify.app/blog/n8n-automation-save-time/
 - Next.js vs WordPress: Which Is Better for Your Business Website?: https://adilali-studio.netlify.app/blog/nextjs-vs-wordpress-business-website/
 - What Should a Dental Clinic Website Include to Get More Appointments?: https://adilali-studio.netlify.app/blog/dental-clinic-website-features-appointments/
+- How Real Estate Agents Can Use Short AI Videos to Get More Listing Enquiries: https://adilali-studio.netlify.app/blog/ai-video-real-estate-listings/
 
 ## Free offer
 - Free AI Website Audit: https://adilali-studio.netlify.app/free-ai-website-audit/ — Adil Ali personally reviews a business website's speed, Google SEO, AI search readiness and conversion basics and sends a short report with priority fixes, free and with no obligation.
