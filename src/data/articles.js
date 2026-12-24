@@ -313,6 +313,78 @@ export const articles = [
     serviceSlug: "ai-website-development-pakistan",
     serviceName: "AI Website Development in Pakistan",
   },
+  {
+    slug: "ai-video-real-estate-listings",
+    title: "How Real Estate Agents Can Use Short AI Videos to Get More Listing Enquiries",
+    description:
+      "Short AI videos help real estate agents present listings, neighbourhoods and market updates on Reels and Shorts every week, with clear voiceover and captions, without a camera crew.",
+    keywords: [
+      "AI video for real estate",
+      "real estate Reels",
+      "property listing video",
+      "real estate social media marketing",
+    ],
+    date: "2026-12-23",
+    readingTime: "5 min read",
+    category: "AI Video",
+    intro:
+      "Most property buyers and renters start on their phone, scrolling photos and short videos long before they call an agent. A listing with only still photos competes against agents who show the home, the street and the neighbourhood in a 30-second video. AI video makes that weekly video habit practical for a solo agent or a small agency, without hiring a camera crew for every listing.",
+    sections: [
+      {
+        heading: "What kind of videos actually bring enquiries?",
+        paragraphs: [
+          "The videos that work are simple and specific: one property, one neighbourhood, or one buyer question at a time. A short tour-style video that opens with the strongest feature — the view, the kitchen, the quiet street — earns the next ten seconds, and clear captions carry the key details for viewers watching on mute.",
+        ],
+        list: [
+          "Listing spotlight: the best features of one property in under a minute",
+          "Neighbourhood guide: schools, markets, parks and commute points nearby",
+          "Buyer question answered: deposits, paperwork steps, viewing etiquette",
+          "Market update: what changed locally this month, in plain language",
+          "Just listed / just sold announcements that keep your name visible",
+        ],
+      },
+      {
+        heading: "Where AI video fits — and where it does not",
+        paragraphs: [
+          "AI video is strongest for presentation and consistency: animated scenes, a professional voiceover in your buyers' language, branded captions and a steady weekly series. It is not a replacement for honest footage of the actual property. Buyers must see the real rooms, real light and real condition, so the practical formula is real listing photos or clips presented with AI-assisted editing, voiceover and motion design — never a generated home passed off as the real one.",
+          "That honesty matters for trust. A video that oversells a property brings disappointed viewings; a video that presents it clearly brings serious enquiries from people who already like what they saw.",
+        ],
+      },
+      {
+        heading: "A weekly rhythm a busy agent can keep",
+        paragraphs: [
+          "Consistency beats one polished video. Two or three short videos a week — one listing, one neighbourhood or market piece, one answered question — teach your local audience to recognise your name when they are ready to move. Each video ends with one clear next step: message for the full details, book a viewing, or ask for a valuation.",
+        ],
+        list: [
+          "Hook in the first two seconds: the strongest feature or the question",
+          "Captions on every video, checked against the voiceover",
+          "Same branding, colours and voice so viewers recognise you instantly",
+          "One call to action per video, not three competing ones",
+        ],
+      },
+      {
+        heading: "Getting started without a production team",
+        paragraphs: [
+          "This is the work I do at Adil Ali Digital Studio: short AI-assisted videos with script, moving scenes, English or Urdu voiceover and synced captions, produced in a steady weekly batch so an agent or small agency stays visible without filming every day. My own channels and the studio showreel on this website demonstrate the style — labelled concept work, not client projects.",
+          "If your listings deserve more than a photo carousel, start with a small pilot batch and judge it by enquiries, not by views alone.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can AI video replace filming a real property?",
+        answer:
+          "No. Buyers need to see the actual property honestly. AI video helps with presentation — voiceover, captions, motion and branding around your real photos and clips — and with neighbourhood or market videos where no single property is being shown.",
+      },
+      {
+        question: "How many videos should a real estate agent post each week?",
+        answer:
+          "Two or three short videos a week is a sustainable rhythm for most agents: one listing spotlight, one neighbourhood or market update, and one buyer question answered. Consistency matters more than volume.",
+      },
+    ],
+    serviceSlug: "ai-video-creation-services",
+    serviceName: "AI Video Creation Services",
+  },
 ];
 
 export function getArticle(slug) {
