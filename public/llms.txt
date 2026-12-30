@@ -87,6 +87,7 @@ Adil Ali has earned nine Google credentials on Coursera, each with a public veri
 - Next.js vs WordPress: Which Is Better for Your Business Website?: https://adilali-studio.netlify.app/blog/nextjs-vs-wordpress-business-website/
 - What Should a Dental Clinic Website Include to Get More Appointments?: https://adilali-studio.netlify.app/blog/dental-clinic-website-features-appointments/
 - How Real Estate Agents Can Use Short AI Videos to Get More Listing Enquiries: https://adilali-studio.netlify.app/blog/ai-video-real-estate-listings/
+- How Salons and Spas Can Reduce No-Shows with Automated Appointment Reminders: https://adilali-studio.netlify.app/blog/salon-spa-automated-appointment-reminders/
 
 ## Free offer
 - Free AI Website Audit: https://adilali-studio.netlify.app/free-ai-website-audit/ — Adil Ali personally reviews a business website's speed, Google SEO, AI search readiness and conversion basics and sends a short report with priority fixes, free and with no obligation.

@@ -385,6 +385,77 @@ export const articles = [
     serviceSlug: "ai-video-creation-services",
     serviceName: "AI Video Creation Services",
   },
+  {
+    slug: "salon-spa-automated-appointment-reminders",
+    title: "How Salons and Spas Can Reduce No-Shows with Automated Appointment Reminders",
+    description:
+      "Automated appointment reminders help salons and spas fill chairs, cut no-shows and save front-desk time. Here is what to automate first, and what to keep personal.",
+    keywords: [
+      "salon appointment reminders",
+      "reduce salon no-shows",
+      "spa booking automation",
+      "salon automation",
+    ],
+    date: "2026-12-30",
+    readingTime: "5 min read",
+    category: "Automation",
+    intro:
+      "An empty chair at 4 pm is money a salon or spa cannot get back. Most no-shows are not rude clients — they are busy people who booked days ago and simply forgot, or whose plans changed and who never told you. A polite automated reminder, sent at the right time with an easy way to confirm or reschedule, fixes much of that without your front desk spending the day on phone calls.",
+    sections: [
+      {
+        heading: "Why reminders work better than phone calls",
+        paragraphs: [
+          "A confirmation call only works if someone answers, and it takes staff time for every single booking. A message waits on the client's phone until they can read it, and a one-tap confirm or reschedule reply gives you an answer you can act on. If a client cancels early, you still have time to offer that slot to someone on your waiting list.",
+        ],
+        list: [
+          "Booking confirmation as soon as the appointment is made",
+          "A reminder the day before, with service, time and stylist or therapist name",
+          "A short same-day reminder for longer treatments",
+          "An easy reschedule option, so cancelling early feels simple, not awkward",
+        ],
+      },
+      {
+        heading: "What else a salon or spa can automate",
+        paragraphs: [
+          "Reminders are the best first step, but the same system can quietly handle other repetitive work. The goal is not to remove the personal touch your clients come back for — it is to remove the chasing, copying and re-typing around it.",
+        ],
+        list: [
+          "Waiting-list messages when a popular slot opens up",
+          "After-visit thank-you and review request, sent once, politely",
+          "Rebooking nudge a few weeks after a haircut, facial or treatment",
+          "Birthday or seasonal offers to past clients, with an opt-out",
+          "A daily summary for the owner: bookings, confirmations and gaps to fill",
+        ],
+      },
+      {
+        heading: "What to keep personal",
+        paragraphs: [
+          "Automation should never pretend to be a person, and it should never make a client feel like a number. Consultations, complaints, allergy or health questions, and special requests belong with your team. Keep messages short, in the language your clients actually use, and always make it obvious how to reach a real person. Also respect consent: only message clients who agreed to hear from you, and honour opt-outs immediately.",
+        ],
+      },
+      {
+        heading: "Getting started without new software chaos",
+        paragraphs: [
+          "You do not need to replace everything at once. A practical setup connects the booking source you already use — a form, a spreadsheet, or a booking tool — to an automation workflow (I build these with n8n and AI at Adil Ali Digital Studio) that sends the confirmation, reminder and follow-up messages on schedule, and flags replies that need a human. Start with reminders for one week, measure how many clients confirm or reschedule early, then add the waiting-list and rebooking messages.",
+          "If your chairs sit empty because clients forget, start small: one reminder flow, measured honestly, before any bigger system.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Will automated reminders annoy salon clients?",
+        answer:
+          "Not if they are few, useful and easy to stop. A confirmation, one reminder the day before, and a clear reschedule option help clients as much as they help you. Problems start when businesses send daily offers disguised as reminders.",
+      },
+      {
+        question: "Do I need a new booking system to automate reminders?",
+        answer:
+          "Usually not. If your bookings already land in a form, spreadsheet or booking tool, an automation workflow can read them and send reminders from there. The first step is checking where your booking data lives today.",
+      },
+    ],
+    serviceSlug: "ai-automation-services",
+    serviceName: "AI Automation Services",
+  },
 ];
 
 export function getArticle(slug) {
